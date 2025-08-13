@@ -1,0 +1,22 @@
+# Primer Paso del Ninja API 👣 #1  
+
+En esta estación, vamos a proporcionar a los participantes una comprensión sólida de **cómo automatizar pruebas de APIs** usando **Robot Framework** y la **Requests Library**.  
+Al finalizar esta sesión, los participantes serán capaces de:  
+
+---
+
+## 🎯 Goals  
+
+- Instalar y configurar Python, Robot Framework y Requests Library.  
+- Crear y manejar sesiones HTTP para mantener autenticación y contexto entre peticiones.  
+- Construir keywords reutilizables para simplificar tests complejos de APIs.  
+- Validar respuestas, códigos de estado y contenido de APIs de manera eficiente.  
+- Aplicar buenas prácticas en la automatización de pruebas de APIs.  
+
+---
+
+## 📂 Index  
+
+- [Warm Up #1](./WarmUp/readme.md) – Instalación y configuración inicial de Robot Framework y Requests Library. +15 M  
+- [Training #1](./Training/readme.md) – Sesiones HTTP, keywords reutilizables y ejemplos prácticos de tests de APIs. +60 M  
+- [Misión #1](./Mision/readme.md) – Ejercicios integrales para automatizar endpoints reales usando Robot Framework. +25 M  
