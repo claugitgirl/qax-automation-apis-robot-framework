@@ -17,41 +17,13 @@ Al final del entrenamiento, los participantes podrán:
 
 ## 📚 Contenido  
 
-### 👣 Primer paso del ninja – : Instalación y configuración  
-- Instalar Python y pip.  
-- Instalar Robot Framework:  
-  ```bash
-  pip install robotframework
-    ```
+### 👣 Stage_1: Primer paso del ninja For Testing
+    - Instalación de Python y Robot Framework.
+    - Conceptos basicos de Python
+    - Api Testing en Postman
 
-## Instalar Requests Library para Robot Framework:
-
- ```bash
-pip install robotframework-requests
- ```
-- Verificar la instalación.
-
-### 👀 Agudizando la visión del ninja – : Sesiones y Keywords
-- Crear sesiones HTTP para mantener cookies y autenticación.
-
-- Definir keywords reutilizables para peticiones comunes (GET, POST, etc.).
-
-- Manejo de variables y parámetros dinámicos.
-
-- Tips para estructurar tests legibles y escalables.
-
-### 🗡️ Forjando las armas del ninja – : Buenas prácticas y ejercicios
-- Mantener tests independientes y claros.
-
-- Validar códigos de estado y respuestas JSON/XML.
-
-- Ejercicios prácticos con APIs reales.
-
-- Integración de tests de APIs en flujos de Robot Framework.
-
-### 💡 Tip del Ninja
-- Siempre reutiliza keywords cuando repitas pasos de pruebas.
-
-- Usa sesiones para no repetir autenticaciones en cada request.
-
-- Mantén tu suite de tests organizada por endpoints o funcionalidades.
+### 👀 Stage_2: Agudizando la visión del ninja 
+    - Introducción a Robot Framework y Requests Library.
+    - Estructura de un proyecto de Robot Framework.
+    - Creación de tests básicos para APIs RESTful.
+    - Manejo de respuestas y validaciones.

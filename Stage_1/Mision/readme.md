@@ -1,117 +1,90 @@
-# Misión Completa: Fundamentos y Práctica Integral de Testing
+# Misión: Automatización de APIs – Dog API 🐶
 
-¡Felicidades por avanzar en tu formación como QA! 🎉  
-Esta misión te ayudará a consolidar todos los conceptos básicos del testing, para que puedas entender, aplicar y documentar procesos de calidad en un proyecto realista.
+## Introducción
+En esta misión vamos a explorar la **Dog API** ([https://dogapi.dog/api/v2](https://dogapi.dog/api/v2)), una API pública que proporciona información sobre razas, grupos y datos curiosos de perros.  
+El objetivo es que los participantes aprendan a transformar una historia de usuario y sus criterios de aceptación en **casos de prueba claros**, ejecutarlos primero manualmente en **Postman** y luego automatizarlos usando **Robot Framework + Requests Library**.
 
----
-
-## 🎯 Objetivo General
-
-Integrar conocimientos teóricos y prácticos para:
-
-- Entender los fundamentos del testing: tipos, niveles, ciclo y fases.  
-- Aplicar conceptos de aseguramiento de calidad y testing manual y automatizado.  
-- Diseñar y escribir casos de prueba claros y estructurados basados en historias de usuario.  
-- Desarrollar una estrategia de pruebas adecuada al contexto del proyecto.  
-- Documentar resultados y buenas prácticas.
+Al finalizar esta misión, los participantes podrán:
+- Construir casos de prueba basados en criterios de aceptación.
+- Validar respuestas de endpoints públicos en Postman.
+- Automatizar pruebas con Robot Framework siguiendo buenas prácticas.
 
 ---
 
-## 🏪 Contexto de Negocio – "FastFood Express"
-
-FastFood Express es una cadena local de comida rápida que quiere lanzar su nueva plataforma web para pedidos en línea. El objetivo es que sus clientes puedan ordenar combos de comida con facilidad y rapidez, seleccionando opciones personalizadas para cada producto.
-
-El equipo de desarrollo ha finalizado el primer módulo funcional para la selección de combos y ha solicitado apoyo para crear una estrategia de pruebas y casos automatizados que aseguren una experiencia fluida y sin errores.
-
----
-
-## 🧩 Escenario de Negocio
-
-Como QA, tu trabajo es comprender el contexto, analizar los requerimientos, planificar la estrategia de pruebas y diseñar casos para validar funcionalidades clave:
-
-- Selección de combos con opciones personalizables (tipo de hamburguesa, ingredientes extra, bebidas).  
-- Agregar productos al carrito.  
-- Modificar cantidades.  
-- Finalizar pedido y recibir confirmación.
+## Historia de Usuario
+**Como** usuario de la aplicación de perros municipal,  
+**Quiero** consultar información sobre razas de perros, grupos de razas y curiosidades,  
+**Para** garantizar que los datos sean correctos y consistentes en los distintos endpoints de la API.
 
 ---
 
-## 📚 Fases de la Misión
+## Criterios de Aceptación
 
-### 1. Revisión Teórica y Análisis
+Para el endpoint `/breeds`, cada objeto de raza debe cumplir con los siguientes criterios:
 
-- Define y explica como aplicarias los siguientes conceptos con tus palabras en la funcionalidad de  **"FastFood Express"**
-  - Tipos de pruebas (funcionales vs no funcionales).  
-  - Niveles de pruebas (unitarias, integración, sistema, aceptación).  
-  - Ciclo de vida del software y cómo el testing se integra en cada fase.  
+1. **Campo `id`**
+    - Debe existir y ser un string UUID válido.
 
+2. **Campo `type`**
+    - Debe existir y ser igual a `"breed"`.
 
+3. **Campo `attributes.name`**
+    - Debe existir y ser un string no vacío.
 
-### 2. Definición de Estrategia de Pruebas
+4. **Campo `attributes.description`**
+    - Debe existir y ser un string descriptivo.
 
-- Describe cómo planificarías la estrategia de pruebas para el módulo de combos de FastFood Express, considerando:  
-  - Identificación de riesgos y casos críticos.  
-  - Propuesta para balancear pruebas manuales y automatizadas.  
+5. **Campo `attributes.hypoallergenic`**
+    - Debe ser un valor booleano (`true` o `false`).
 
-### 3. Creación de Casos de Prueba
+6. **Campo `attributes.life`**
+    - Debe contener `min` y `max` como enteros.
+    - Valores permitidos: `min` ≥ 10, `max` ≤ 20.
 
-- Basado en esta historia de usuario:  
+7. **Campos `attributes.male_weight` y `attributes.female_weight`**
+    - Deben contener `min` y `max` como enteros.
+    - Los rangos deben ser **iguales para macho y hembra**:
+      ```
+      male_weight.min == female_weight.min
+      male_weight.max == female_weight.max
+      ```
 
-  > *Como cliente de FastFood Express, quiero seleccionar un combo de hamburguesa personalizada con ingredientes extra y agregarlo a mi carrito para completar mi pedido.*  
+8. **Campo `relationships.group.data`**
+    - Debe contener `id` como string y `type` igual a `"group"`.
 
-- Diseña **mínimo 10 casos de prueba** que incluyan:  
-  - Descripción clara del objetivo del caso.  
-  - Precondiciones.  
-  - Pasos detallados para ejecución.  
-  - Resultado esperado.  
-  - Identificación si es prueba funcional o no funcional.  
-  - Tipo y nivel de prueba asociado.  
+9. **Raza existente**
+    - Al consultar la raza por su `id` usando `/breeds/{id}`:
+        - Si el `id` corresponde a una raza existente, el sistema **debe devolver código HTTP 200**.
+        - La respuesta debe incluir el `id` solicitado y toda la información asociada (`name`, `description`, `life`, `weight`, `hypoallergenic`, `group`).
 
-- Cada caso de prueba debera ser escrito en el formato Gherkin/Tradicional.  
-
-### 4. Documentación y Presentación
-
-- Crea un documento resumen que incluya:  
-  - Explicaciones conceptuales del punto 1.  
-  - Estrategia de pruebas planificada en el punto 2.  
-  - Casos de prueba detallados del punto 3.  
-  - Reflexión personal sobre cómo aplicarías esto en un equipo real.  
-
----
-
-## 📌 Requerimientos y Entregables
-
-- Documento en formato PDF o Markdown con todo lo solicitado.  
-- Claridad, orden y coherencia en la presentación.  
-- Lenguaje claro y natural, adecuado para equipos de desarrollo y QA.  
-- Fecha límite: 8 horas antes de la siguiente mentoría.  
+10. **Raza inexistente**
+    - Al consultar la raza por su `id` usando `/breeds/{id}`:
+        - Si el `id` no corresponde a ninguna raza, el sistema **debe devolver código HTTP 404**.
+        - La respuesta puede incluir un mensaje indicando que la raza no fue encontrada.
 
 ---
 
-## 💡 Consejos
+## Challenge para el estudiante
 
-- Piensa en el usuario final al diseñar tus casos.  
-- Considera la posibilidad de encontrar errores comunes y cómo probarlos.  
-- Recuerda que un buen caso de prueba es claro, replicable y medible.  
+💡 **Instrucciones:**
+1. Construir los casos de prueba que cubran todos los criterios de aceptación.
+2. Probar los casos primero en **Postman** para validar manualmente la respuesta de los endpoints.
+3. Automatizar los mismos casos usando **Robot Framework + Requests Library**, siguiendo buenas prácticas:
+    - Validar códigos HTTP.
+    - Verificar campos obligatorios en las respuestas.
+    - Manejar listas de datos y propiedades anidadas (`attributes`, `relationships`).
 
----
-
-¡Listo para convertirte en un profesional del testing con una base sólida y práctica real! 🚀  
-Si quieres, puedo ayudarte con revisión y feedback personalizado en tu entrega.  
-
-## 🎥 Recomendación de Videos sobre Pruebas de Software
-
-Para profundizar en los fundamentos de las pruebas de software y su importancia en el desarrollo de aplicaciones, te recomiendo los siguientes videos:
-
-1. **Ep2 | Pruebas y Depuración**
-   - **Descripción:** Pruebas y Depuración ¿Para que sirven las pruebas de Software? Fundamentos de Prueba
-   - **Enlace:** [Ver video](https://www.youtube.com/watch?v=k4pgVI3X3Us) 
-
-2. **Ep3 | Error, defecto y falla**
-   - **Descripción:** Error, Defecto y Falla | Falsos Positivos y Falsos Negativos ISTQB.
-   - **Enlace:** [Ver video](https://www.youtube.com/watch?v=COEdDGrb-hI)
+**Mensaje para el estudiante:**
+> "Primero prueba los endpoints en Postman para familiarizarte con la estructura de la API. Luego automatiza los tests en Robot Framework, transformando cada caso de prueba manual en un test reproducible y confiable. Recuerda validar tanto códigos de estado como los campos importantes de cada respuesta."
 
 ---
 
-**Mentor:** Luis Carlos Marín Campos  
-[Contacto: +57 315 2938051]  
+## 💡 Tip importante
+Para construir tus casos de prueba correctamente, siempre guíate por la **documentación oficial de la API** disponible en Swagger.  
+En el caso de la **Dog API**, consulta todos los endpoints, parámetros, estructuras de respuesta y códigos HTTP esperados aquí: [Dog API Swagger](https://dogapi.dog/api/v2/api-docs/v2/swagger.json).
+
+Esto te permitirá:
+- Entender la estructura de los endpoints y las relaciones entre recursos.
+- Verificar los campos obligatorios y sus tipos.
+- Diseñar casos de prueba precisos y evitar errores por suposiciones incorrectas.
+- Automatizar tests de manera confiable en Postman y Robot Framework.
