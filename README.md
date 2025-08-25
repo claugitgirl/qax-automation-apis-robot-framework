@@ -14,6 +14,7 @@ Al final del entrenamiento, los participantes podrán:
 - Integrar buenas prácticas en la automatización de APIs.  
 
 ---
+[![Título del video](https://img.youtube.com/vi/4z3BAFA019E/0.jpg)](https://www.youtube.com/watch?v=4z3BAFA019E)
 
 ## 📚 Contenido  
 
