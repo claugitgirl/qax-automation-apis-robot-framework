@@ -116,4 +116,4 @@ precio = 19.99     # float
 activo = True      # bool
 ```
 
-### 👈 Volver al [Stage 1](../readme.md)
+### 👈 Volver al [Stage 1](../README.md)

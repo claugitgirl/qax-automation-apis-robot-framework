@@ -16,7 +16,7 @@ Al final del entrenamiento, los participantes podrán:
 ---
 ## 📚 Contenido  
 
-### 👣 [Stage_1](/Stage_1/readme.md): Primer paso del ninja For Testing
+### 👣 [Stage_1](/Stage_1/README.md): Primer paso del ninja For Testing
     - Instalación de Python y Robot Framework.
     - Conceptos basicos de Python
     - Api Testing en Postman
