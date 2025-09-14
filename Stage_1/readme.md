@@ -21,4 +21,4 @@ Al finalizar esta sesión, los participantes serán capaces de:
 - [Training #1](./Training/README.md) – Sesiones HTTP, keywords reutilizables y ejemplos prácticos de tests de APIs.   
 - [Misión #1](./Mision/README.md) – Ejercicios integrales para automatizar endpoints reales usando Robot Framework.  
 
-### 👈 Volver al [Inicio](../readme.md)
+### 👈 Volver al [Inicio](../README.md)
