@@ -9,10 +9,10 @@ El objetivo de este entrenamiento es introducir a los participantes en la automa
 ## Index
 
 - [Preparando el Entorno para Python](#iPreparando-el-Entorno-para-Python) (Tiempo de lectura/practica: 10 minutos)  
-- [Instalación de IDE](#ide-recomendados)  (Tiempo de practica: 10 minutos)  
+- [Instalación de IDE](#ide-recomendados)  (Tiempo de practica: 5 minutos)  
 - [Configuracion de ambiente virutal en Python](#configuración-del-ambiente-virtual-y-dependencias) (Tiempo de practica: 15 minutos)  
-- [Introducción a Python](#introducción-a-python--conceptos-básicos-) (Tiempo de lectura/practica: 15 minutos)  
-- Varibles y Tipos de Datos en Python (Tiempo de lectura: 10 minutos)
+- [Introducción a Python](#introducción-a-python--conceptos-básicos-) (Tiempo de lectura/practica: 25 minutos)  
+-  [Introducción al API Testing con Postman](#introducción-al-api-testing-con-postman) (Tiempo de lectura/practica: 15 minutos) 
 
 ---
 ## Preparando el Entorno para Python
@@ -74,7 +74,9 @@ cd ruta/del/proyecto
 python -m venv venv
 ```
 
-2. Activarlo
+2. Activar el ambiente virtual
+
+Después de crearlo, para comenzar a trabajar en tu proyecto necesitas activar el ambiente virtual. Esto le indica a la terminal que use el Python y las librerías que están dentro de ese entorno, y no las globales del sistema.
 
 🪟 En Windows:
 
@@ -87,6 +89,8 @@ venv\Scripts\activate
 ```
 source venv/bin/activate
 ```
+
+👉 Cuando lo actives, verás el nombre del entorno (por ejemplo (venv)) al inicio de la línea de tu terminal.
 
 3. Instalar dependencias por separado
 
@@ -129,6 +133,7 @@ Facilita la organización de librerías, especialmente cuando un proyecto crece 
 Es ideal para proyectos en equipo o cuando subes tu código a GitHub.
 
 5. Guardar dependencias actuales en un requirements.txt
+
 ```
 pip freeze > requirements.txt
 
@@ -143,15 +148,46 @@ Facilita compartir el proyecto con otras personas: solo deben ejecutar pip insta
 
 Es clave cuando subes un proyecto a GitHub o trabajas en equipo, ya que garantiza que todos los automatizadores tengan las mismas versiones de librerías.
 
+6. Desactivar el ambiente virtual
+
+Cuando terminas de trabajar en tu proyecto, es recomendable desactivar el ambiente virtual para volver al entorno global de Python. Esto se hace simplemente con el comando:
+
+```
+deactivate
+
+```
+👉 Al ejecutar ese comando, la terminal deja de usar el Python y las librerías del entorno virtual, y regresa al Python instalado en tu sistema.
+
 ## Introducción a Python – Conceptos Básicos 🐍
 
 Python es un lenguaje de programación de alto nivel, interpretado, fácil de leer y ampliamente utilizado en **automatización, análisis de datos y desarrollo web**.  
 En este módulo revisaremos los conceptos fundamentales que todo tester que quiera automatizar debe conocer.
 
 ---
+### 1. ¿Cómo ejecutar un archivo Python desde la consola?  
 
-## 1. Tipos de datos principales
-Python tiene varios tipos de datos que permiten almacenar información de distintas formas:
+1. Crear un archivo .py
+
+ejemplo hola.py
+
+2. Navegar hasta la carpeta
+
+En la consola, usa el comando cd para ir a la carpeta donde guardaste el archivo:
+
+cd ruta/de/tu/carpeta
+
+3. Ejecutar el archivo
+
+Escribe:
+```
+python hola.py
+```
+
+👉 La consola debería mostrar el resultado
+
+###  2. Tipos de datos principales
+En Python, los tipos de datos son como las diferentes cajas en las que guardamos información.
+Cada caja tiene un propósito: una sirve para números, otra para texto, otra para listas de cosas, etc.
 
 | Tipo de dato | Ejemplo | Descripción |
 |--------------|---------|-------------|
@@ -163,15 +199,172 @@ Python tiene varios tipos de datos que permiten almacenar información de distin
 | `tuple`      | (1,2,3)| Tuplas ordenadas e inmutables |
 | `dict`       | {"nombre":"Ana", "edad":25} | Diccionarios con pares clave-valor |
 
----
+![Tipo de datos principales](Tipos_de_datos_en_Python.png)
 
-## 2. Inicialización de variables
-En Python, no es necesario declarar el tipo de variable:
+### 3. Inicialización de variables
+Una variable es como una etiqueta que le pones a una caja para recordar qué guardaste allí.
+En Python no tienes que decir de qué tipo es la caja, Python lo adivina por lo que pongas dentro.
+
 ```python
 edad = 25          # int
 nombre = "Juan"    # str
 precio = 19.99     # float
 activo = True      # bool
 ```
+
+### 4. Funciones principales de Python  
+
+Una **función** es como una **herramienta** que ya viene lista en Python para ayudarte a hacer algo sin tener que reinventar la rueda.  
+Por ejemplo: si quieres mostrar un mensaje en la pantalla, existe la función `print()`.  
+
+Aquí te dejo las más importantes para empezar:  
+
+| Función | Ejemplo | Explicación |
+|---------|---------|-------------|
+| `print()` | `print("Hola Mundo")` | Muestra un mensaje o valor en la pantalla. Es como "hablar con el usuario". |
+| `type()`  | `type(10)` → `<class 'int'>` | Te dice qué tipo de dato tiene una variable o valor. |
+| `len()`   | `len("Python")` → `6` | Devuelve la longitud (cantidad de elementos) de una cadena, lista, etc. |
+| `input()` | `nombre = input("¿Cómo te llamas? ")` | Permite al usuario escribir algo en la consola. |
+| `int()` / `float()` / `str()` | `int("25")` → `25` | Convierte valores a número entero, decimal o texto. |
+| `max()` / `min()` | `max(5, 10, 2)` → `10` | Devuelve el número mayor o menor de un conjunto. |
+| `sum()` | `sum([1, 2, 3])` → `6` | Suma todos los elementos de una lista. |
+
+---
+
+#### **Ejemplo práctico paso a paso**  
+
+```python
+# 1. Mostrar un mensaje
+print("Bienvenido a Python")
+
+# 2. Saber el tipo de dato
+x = 3.14
+print(type(x))   # → <class 'float'>
+
+# 3. Contar letras
+palabra = "automatización"
+print(len(palabra))  # → 14
+
+# 4. Pedir datos al usuario
+nombre = input("¿Cuál es tu nombre? ")
+print("Hola", nombre)
+
+# 5. Conversiones
+numero_texto = "42"
+numero_entero = int(numero_texto)
+print(numero_entero + 10)  # → 52
+
+# 6. Funciones matemáticas
+numeros = [5, 12, 3, 7]
+print("Mayor:", max(numeros))   # → 12
+print("Menor:", min(numeros))   # → 3
+print("Suma:", sum(numeros))    # → 27
+```
+## Introducción al API Testing con Postman  
+
+El **API Testing** (pruebas de APIs) consiste en verificar que los servicios que exponen los sistemas (normalmente en formato **REST** o **SOAP**) funcionen correctamente.  
+Con este tipo de pruebas comprobamos que los **endpoints** (rutas URL que responden a peticiones) devuelvan lo esperado: datos correctos, tiempos adecuados y errores bien gestionados.  
+
+Una de las herramientas más usadas para esto es **Postman**.  
+
+---
+
+### 1. Instalación de Postman  
+
+Tienes dos formas de usar Postman:  
+
+### 🔹 Opción 1: Aplicación de escritorio  
+1. Ve a la página oficial: [postman](https://www.postman.com/downloads/)  
+2. Descarga la versión para tu sistema operativo (Windows, Mac o Linux).  
+3. Instala la aplicación y crea una cuenta gratuita (necesaria para guardar colecciones en la nube).  
+
+### 🔹 Opción 2: Cliente Online (sin instalar nada)  
+1. Ingresa a [a la version web](https://identity.getpostman.com/signup?continue=https%3A%2F%2Fgo.postman.co%2Fhome)  
+2. Haz clic en **Sign In** o **Sign Up** para registrarte.  
+3. Podrás usar Postman directamente en tu navegador con las mismas funcionalidades principales.  
+
+---
+
+### 2. Crear tu primer request  
+
+Un **request** es una solicitud que haces a una API (ejemplo: pedir usuarios, crear un registro, etc.).  
+
+1. Abre Postman.  
+2. Haz clic en **New → HTTP Request**.  
+
+![Crear nuevo request](new_request.png)
+
+3. Elige el método HTTP (ejemplo: `GET`, `POST`, `PUT`, `DELETE`).  
+4. Escribe la URL de la API. Ejemplo: https://jsonplaceholder.typicode.com/posts
+5. Haz clic en **Send**.  
+6. Verás la respuesta de la API en la parte inferior (normalmente en formato **JSON**).  
+
+5. Haz clic en **Send**.  
+6. Verás la respuesta de la API en la parte inferior (normalmente en formato **JSON**).  
+
+---
+
+### 3. Importar una colección en Postman  
+
+Una **colección** es un conjunto de requests organizados (por ejemplo: login, creación de usuario, eliminación, etc.).  
+Esto permite compartir pruebas fácilmente dentro de un equipo.  
+
+### Pasos para importar una colección:  
+1. Descarga o copia el enlace de la colección (generalmente un archivo `.json`).  
+2. En Postman, haz clic en **Import** (arriba a la izquierda).  
+3. Selecciona el archivo `.json` o pega el link de la colección.  
+4. Haz clic en **Import**.  
+5. Verás la colección lista en el panel lateral, lista para ejecutar las pruebas.  
+
+
+![Importar nueva colección](new_collection.png)
+---
+
+
+## Mini desafío
+### 1. Mini desafío – Python 🐍
+Objetivo: practicar inicialización de variables, tipos de datos y funciones básicas (print, type, len, input).
+
+   #### Instrucciones:
+
+   1. rea un archivo llamado mi_ficha.py.
+
+   2. Dentro, guarda tu información en variables:
+
+      - Tu nombre (str)
+
+      - Tu edad (int)
+
+      - Si estás estudiando automatizacion en apis (bool)
+
+      - Tu lista de hobbies (list)
+
+   3. Muestra la información en pantalla con print().
+
+   4. Usa type() para imprimir el tipo de cada variable.
+
+   5. Pregunta al usuario con input() cuál es su hobby favorito y agrega ese hobby a tu lista.
+
+   6. Muestra cuántos hobbies hay en total usando len().
+
+   7. Cambiar el valor de edad sumándole 1 (como si hubieras cumplido años) y vuelve a mostrarlo en pantalla.
+
+### 2. Mini desafío – Postman 📨
+
+Objetivo: familiarizarse con el flujo de trabajo de importar colecciones y ejecutar requests.
+
+#### Instrucciones:
+
+En la carpeta warmup/ de tu proyecto, guarda el archivo stage_1_warmup_qax.json.
+
+1. Abre Postman en tu máquina/web
+
+2. Haz clic en Import (arriba a la izquierda).
+
+3. Selecciona Upload Files y carga el archivo warmup_collection.json.
+
+4. Verifica que la colección Api Testing - QAXPERT aparece en tu panel izquierdo.
+
+Ejecuta al menos una petición de la colección para confirmar que la importación fue exitosa.
 
 ### 👈 Volver al [Stage 1](../README.md)
