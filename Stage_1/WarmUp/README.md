@@ -429,7 +429,10 @@ Sección dedicada a la creación de **keywords personalizados**. Permite encapsu
 
 
 ## Mini desafío
-### 1. Mini desafío – Python 🐍
+
+Los mini desafíos están diseñados para que pongas en práctica conceptos clave de automatización y testing de manera rápida y enfocada. No son proyectos largos, sino ejercicios concretos que te ayudarán a reforzar habilidades y a perder el miedo a la práctica.
+
+### 1. Python 🐍
 Objetivo: practicar inicialización de variables, tipos de datos y funciones básicas (print, type, len, input).
 
    #### Instrucciones:
@@ -456,7 +459,7 @@ Objetivo: practicar inicialización de variables, tipos de datos y funciones bá
 
    7. Cambiar el valor de edad sumándole 1 (como si hubieras cumplido años) y vuelve a mostrarlo en pantalla.
 
-### 2. Mini desafío – Postman 📨
+### 2. Postman 📨
 
 Objetivo: familiarizarse con el flujo de trabajo de importar colecciones y ejecutar requests.
 
