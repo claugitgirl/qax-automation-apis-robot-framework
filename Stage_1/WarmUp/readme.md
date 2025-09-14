@@ -114,3 +114,5 @@ edad = 25          # int
 nombre = "Juan"    # str
 precio = 19.99     # float
 activo = True      # bool
+
+### Volver al [Stage 1](../readme.md)
