@@ -13,7 +13,9 @@ El objetivo de este entrenamiento es introducir a los participantes en la automa
 - [Configuracion de ambiente virutal en Python](#configuración-del-ambiente-virtual-y-dependencias) (Tiempo de practica: 15 minutos)  
 - [Introducción a Python](#introducción-a-python--conceptos-básicos-) (Tiempo de lectura/practica: 25 minutos)  
 -  [Introducción al API Testing con Postman](#introducción-al-api-testing-con-postman) (Tiempo de lectura/practica: 15 minutos) 
-
+- [Métodos principales de los servicios web (HTTP Methods)](#métodos-principales-de-los-servicios-web-http-methods) (Tiempo de lectura/practica: 8 minutos) 
+- [Estructura básica de un archivo en Robot Framework](#estructura-básica-de-un-archivo-en-robot-framework)(Tiempo de lectura/practica: 8 minutos) 
+- [Mini desafío](#mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
 ---
 ## Preparando el Entorno para Python
 
@@ -21,7 +23,7 @@ Antes de escribir código para pruebas, necesitamos tener Python listo.
 
 ### 🪟 Instalación en Windows:
 
-1. Ir a [https://www.python.org/downloads/](https://www.python.org/downloads/){:hreflang="de"}
+1. Ir a [https://www.python.org/downloads/](https://www.python.org/downloads/)
 2. Descargar la última versión estable.
 3. Durante la instalación, **marcar la casilla "Add Python to PATH"**.
 4. Verificar instalación:
@@ -47,9 +49,9 @@ Antes de escribir código para pruebas, necesitamos tener Python listo.
 
 Debes elegir una de las siguientes opciones según tu sistema operativo. En el enlace encontrarás el instalador correspondiente; simplemente descárgalo y sigue los pasos que se indican para completar la instalación.
 
-- [VS Code](https://code.visualstudio.com/Download){:target="_blank"} → Ligero, extensiones para Python y control de versiones.
+- [VS Code](https://code.visualstudio.com/Download) → Ligero, extensiones para Python y control de versiones.
 
-- [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/other.html){:target="_blank"} → Ideal si quieres un IDE especializado en Python.
+- [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/other.html) → Ideal si quieres un IDE especializado en Python.
 
 ### Configuración del Ambiente Virtual y Dependencias
 Un ambiente virtual en Python (virtual environment o venv) es un espacio aislado donde puedes instalar y manejar librerías sin que afecten a otras aplicaciones o proyectos en tu computador.
@@ -274,12 +276,12 @@ Una de las herramientas más usadas para esto es **Postman**.
 Tienes dos formas de usar Postman:  
 
 ### 🔹 Opción 1: Aplicación de escritorio  
-1. Ve a la página oficial: [postman](https://www.postman.com/downloads/){:target="_blank"}  
+1. Ve a la página oficial: [postman](https://www.postman.com/downloads/)  
 2. Descarga la versión para tu sistema operativo (Windows, Mac o Linux).  
 3. Instala la aplicación y crea una cuenta gratuita (necesaria para guardar colecciones en la nube).  
 
 ### 🔹 Opción 2: Cliente Online (sin instalar nada)  
-1. Ingresa a [a la version web](https://identity.getpostman.com/signup?continue=https%3A%2F%2Fgo.postman.co%2Fhome){:target="_blank"}  
+1. Ingresa a [a la version web](https://identity.getpostman.com/signup?continue=https%3A%2F%2Fgo.postman.co%2Fhome)
 2. Haz clic en **Sign In** o **Sign Up** para registrarte.  
 3. Podrás usar Postman directamente en tu navegador con las mismas funcionalidades principales.  
 
@@ -318,7 +320,112 @@ Esto permite compartir pruebas fácilmente dentro de un equipo.
 
 
 ![Importar nueva colección](new_collection.png)
+
+## Métodos principales de los servicios web (HTTP Methods)
+
+
+Cuando probamos o consumimos un servicio web (API), usamos **métodos HTTP**.  
+Estos métodos son como **acciones** que le pedimos al servidor que ejecute sobre un recurso (ejemplo: usuarios, productos, pedidos).  
+
 ---
+
+###  1. GET
+- **¿Qué hace?**  
+  Sirve para **consultar información** de un recurso.
+- **Ejemplo de la vida real:**  
+  Como preguntar en una librería: *"¿Tienen el libro X?"*
+- **Ejemplo en API:**  
+```
+GET /usuarios
+GET /usuarios/5
+```
+- **Postman:** No necesita body, solo la URL.
+
+### 2. POST
+- **¿Qué hace?**  
+Sirve para **crear un nuevo recurso** en el servidor.
+- **Ejemplo de la vida real:**  
+Como llenar un formulario para registrarte en una página.
+- **Ejemplo en API:**  
+```
+POST /usuarios
+Body: {
+"nombre": "Ana",
+"edad": 25
+}
+```
+- **Resultado esperado:** Se crea un usuario nuevo y normalmente devuelve un código **201 Created**.
+### 3. PUT
+- **¿Qué hace?**  
+Sirve para **reemplazar o actualizar completamente** un recurso.
+- **Ejemplo de la vida real:**  
+Como cambiar toda tu hoja de datos en una oficina (ponen una nueva en lugar de la vieja).
+- **Ejemplo en API:**  
+
+```
+PUT /usuarios/5
+Body: {
+"nombre": "Ana María",
+"edad": 26
+}
+
+```
+
+- **Resultado esperado:** Se reemplaza toda la información del usuario con id=5.
+
+
+### 4. PATCH
+- **¿Qué hace?**  
+Sirve para **actualizar parcialmente** un recurso (solo un campo o algunos).
+- **Ejemplo de la vida real:**  
+Como corregir solo tu número de celular en un formulario sin cambiar lo demás.
+- **Ejemplo en API:**  
+```
+PATCH /usuarios/5
+Body: {
+"edad": 27
+}
+```
+- **Resultado esperado:** Solo se actualiza la edad, el resto de datos permanecen iguales.
+
+### 5. DELETE
+- **¿Qué hace?**  
+Sirve para **eliminar un recurso**.
+- **Ejemplo de la vida real:**  
+Como dar de baja tu cuenta en una red social.
+- **Ejemplo en API:**  
+```
+DELETE /usuarios/5
+```
+- **Resultado esperado:** El servidor elimina el usuario con id=5.
+
+![Metodo HTTP](metodo_http.png)
+
+## Estructura básica de un archivo en Robot Framework   
+Un archivo de Robot Framework se organiza en **secciones**. Cada sección comienza con un encabezado rodeado de tres asteriscos (`***`). Estas son las principales:  
+
+---
+
+###  Settings  
+Aquí defines la **configuración** de tu suite de pruebas:  
+- Librerías que vas a usar (`Library`).  
+- Recursos compartidos (`Resource`).  
+- Variables globales (`Variables`).  
+- Configuraciones generales (como `Suite Setup` o `Suite Teardown`).  
+
+### Variables  
+Sección donde se declaran **valores reutilizables** que facilitan el mantenimiento y evitan la duplicación de datos dentro de las pruebas.  
+
+### Test Cases  
+Sección en la que se escriben los **casos de prueba**. Cada caso incluye un nombre descriptivo y una secuencia de pasos definidos con keywords.  
+
+### Keywords  
+Sección dedicada a la creación de **keywords personalizados**. Permite encapsular lógica y pasos repetitivos para hacer que las pruebas sean más legibles, organizadas y reutilizables.  
+
+![Metodo HTTP](estructura_basica_robot_framework.png)
+
+---
+
 
 
 ## Mini desafío
@@ -366,5 +473,26 @@ En la carpeta warmup/ de tu proyecto, guarda el archivo stage_1_warmup_qax.json.
 4. Verifica que la colección Api Testing - QAXPERT aparece en tu panel izquierdo.
 
 Ejecuta al menos una petición de la colección para confirmar que la importación fue exitosa.
+
+
+💡 **Tip para testers:**  
+
+- En Postman, usa **variables de entorno** para cambiar fácilmente entre `dev`, `qa` y `prod`.  
+
+- Siempre valida el **status code** (200, 201, 400, 404, 500) en tus pruebas de APIs.  
+
+- En programación, una **variable** es solo un nombre que guarda un valor: `edad = 25`.  
+
+- Los **tipos de datos** más comunes son: `string`, `int`, `float`, `bool`, `list` y `dict`.  
+
+- Los métodos de API más usados son:  
+  - `GET` → Consultar información  
+  - `POST` → Crear un recurso  
+  - `PUT/PATCH` → Actualizar un recurso  
+  - `DELETE` → Eliminar un recurso  
+
+- En Python, usa `print()` para mostrar resultados y `type()` para ver el tipo de una variable.  
+
+- En Postman puedes escribir pequeños **tests en JavaScript** para validar respuestas automáticamente.  
 
 ### 👈 Volver al [Stage 1](../README.md)
