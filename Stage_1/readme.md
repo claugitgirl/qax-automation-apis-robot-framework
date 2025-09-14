@@ -18,7 +18,7 @@ Al finalizar esta sesión, los participantes serán capaces de:
 ## 📂 Index  
 
 - [Warm Up #1](./WarmUp/readme.md) – Instalación y configuración inicial de Robot Framework y Requests Library. 
-- [Training #1](./Training/README.md) – Sesiones HTTP, keywords reutilizables y ejemplos prácticos de tests de APIs.   
+- [Training #1](./Training/readme.md) – Sesiones HTTP, keywords reutilizables y ejemplos prácticos de tests de APIs.   
 - [Misión #1](./Mision/README.md) – Ejercicios integrales para automatizar endpoints reales usando Robot Framework.  
 
 ### 👈 Volver al [Inicio](../README.md)
