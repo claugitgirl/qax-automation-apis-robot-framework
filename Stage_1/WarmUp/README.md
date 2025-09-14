@@ -21,7 +21,7 @@ Antes de escribir código para pruebas, necesitamos tener Python listo.
 
 ### 🪟 Instalación en Windows:
 
-1. Ir a [https://www.python.org/downloads/](https://www.python.org/downloads/){:target="_blank"}
+1. Ir a [https://www.python.org/downloads/](https://www.python.org/downloads/){:hreflang="de"}
 2. Descargar la última versión estable.
 3. Durante la instalación, **marcar la casilla "Add Python to PATH"**.
 4. Verificar instalación:
