@@ -14,7 +14,7 @@ Al final del entrenamiento, los participantes podrán:
 - Integrar buenas prácticas en la automatización de APIs.  
 
 ---
-[![Título del video](https://img.youtube.com/vi/4z3BAFA019E/0.jpg)](https://www.youtube.com/watch?v=4z3BAFA019E)
+[![Título del video](https://img.youtube.com/vi/4z3BAFA019E/0.jpg)](https://www.youtube.com/watch?v=j6FkDTEFAXg&list=PLfHq1ecEdJP5RPw3D3HuZKum0voULL3T9)
 
 ## 📚 Contenido  
 
@@ -29,5 +29,6 @@ Al final del entrenamiento, los participantes podrán:
     - Variables en Robot Framework
     - Keywords (Palabras claves) en Robot framework
     - Estructura de un proyecto de Robot Framework.
-    - Creación de tests avanzados para APIs RESTful.
+    - Creación de tests básicos para APIs RESTful.
     - Manejo de respuestas y validaciones.
+
