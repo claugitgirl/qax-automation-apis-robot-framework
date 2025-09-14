@@ -19,3 +19,5 @@
     - **[Challenge 01:](Challegue_1_Probando_Postman.md)**  Probar endpoint en Postman
 - **[Exercise 02:](Exersice_2_Primer_Test_Automatizado_Apis.md)** Primer test automatizado con Request Library Python
     - **[Challenge 02:](Challegue_2_Automatizando_mi_primera_api.md)** Automatizando mi primera Api.
+
+### 👈 Volver al [Stage 1](../readme.md)

@@ -88,3 +88,6 @@ Esto te permitirá:
 - Verificar los campos obligatorios y sus tipos.
 - Diseñar casos de prueba precisos y evitar errores por suposiciones incorrectas.
 - Automatizar tests de manera confiable en Postman y Robot Framework.
+
+
+### 👈 Volver al [Stage 1](../readme.md)
