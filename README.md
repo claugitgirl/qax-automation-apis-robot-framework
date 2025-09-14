@@ -14,8 +14,6 @@ Al final del entrenamiento, los participantes podrán:
 - Integrar buenas prácticas en la automatización de APIs.  
 
 ---
-[![Título del video](https://img.youtube.com/vi/4z3BAFA019E/0.jpg)](https://www.youtube.com/watch?v=j6FkDTEFAXg&list=PLfHq1ecEdJP5RPw3D3HuZKum0voULL3T9)
-
 ## 📚 Contenido  
 
 ### 👣 [Stage_1](/Stage_1/README.md): Primer paso del ninja For Testing
