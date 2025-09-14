@@ -90,4 +90,4 @@ Esto te permitirá:
 - Automatizar tests de manera confiable en Postman y Robot Framework.
 
 
-### 👈 Volver al [Stage 1](../readme.md)
+### 👈 Volver al [Stage 1](../README.md)

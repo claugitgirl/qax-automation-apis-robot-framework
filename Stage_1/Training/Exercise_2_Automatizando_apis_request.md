@@ -78,6 +78,9 @@ Listar Comentarios de un Post
     Length Should Be Greater Than    ${comentarios}    0
 
 ```
+
+### 👈 Volver al [Training](./README.md)
+
 ### 💡 Tip:
 
 - Primero valida estos casos en Postman para confirmar que los endpoints funcionan.

@@ -38,3 +38,5 @@ Usando **Postman** como herramienta de prueba, construye **tres casos de prueba*
 
 **Mensaje para el estudiante:**
 > "Usa esta historia de usuario como guía para crear tus propios casos de prueba en Postman. Asegúrate de validar códigos HTTP, revisar campos obligatorios en la respuesta y anotar cualquier comportamiento inesperado. Una vez que tengas los tests funcionando, estarás listo para automatizarlos usando Rest Assured."
+
+### 👈 Volver al [Training](./README.md)
