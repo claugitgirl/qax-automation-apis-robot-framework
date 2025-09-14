@@ -18,13 +18,16 @@ Al final del entrenamiento, los participantes podrán:
 
 ## 📚 Contenido  
 
-### 👣 [Stage_1](Stage_1): Primer paso del ninja For Testing
+### 👣 [Stage_1](/Stage_1/README.md): Primer paso del ninja For Testing
     - Instalación de Python y Robot Framework.
     - Conceptos basicos de Python
     - Api Testing en Postman
+    - Introducción a Robot Framework y Requests Library
+    - Escribiendo mi primer caso de prueba automatizado en Apis.
 
 ### 👀 Stage_2: Agudizando la visión del ninja 
-    - Introducción a Robot Framework y Requests Library.
+    - Variables en Robot Framework
+    - Keywords (Palabras claves) en Robot framework
     - Estructura de un proyecto de Robot Framework.
-    - Creación de tests básicos para APIs RESTful.
+    - Creación de tests avanzados para APIs RESTful.
     - Manejo de respuestas y validaciones.
