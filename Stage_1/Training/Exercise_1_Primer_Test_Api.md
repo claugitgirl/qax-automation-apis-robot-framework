@@ -1,4 +1,4 @@
-## Introducción
+# Exercise 01: Primer test de API – Historia de usuario y casos de pruebat
 
 En este ejercicio, vamos a sentar las bases para automatizar pruebas de APIs partiendo de una **historia de usuario real**.  
 El objetivo es que los participantes comprendan cómo definir criterios de aceptación claros y transformar esos criterios en **casos de prueba concretos**, listos para ejecutarse manualmente o automatizarse posteriormente con Rest Assured.
@@ -8,18 +8,18 @@ Al finalizar este ejercicio, los participantes podrán:
 - Identificar criterios de aceptación que sean medibles y verificables.
 - Definir casos de prueba claros que cubran escenarios básicos de GET y POST.
 - Prepararse para la automatización de pruebas de APIs de forma ordenada y escalable.
-# Exercise 01: Primer test de API – Historia de usuario y casos de prueba
+---
 
-# Historia de Usuario: Gestión de Publicaciones y Comentarios
+## Historia de Usuario: Gestión de Publicaciones y Comentarios
 
-## Historia de Usuario
+### Historia de Usuario
 **Como** tester de APIs,  
 **Quiero** poder crear publicaciones (posts), listar usuarios y obtener comentarios asociados a un usuario  
 **Para** validar que la API funcione correctamente y que los datos sean consistentes.
 
----
+Base_url: https://jsonplaceholder.typicode.com/
 
-## Criterios de Aceptación
+### Criterios de Aceptación
 1. **Crear un post**:
     - POST `/posts` debe devolver HTTP 201.
     - La respuesta debe contener `id` asignado y reflejar los datos enviados (`title`, `body`, `userId`).
@@ -34,9 +34,9 @@ Al finalizar este ejercicio, los participantes podrán:
 
 ---
 
-## Casos de Prueba
+### Solucion
 
-### CP01: Crear un nuevo post
+#### CP01: Crear un nuevo post
 - **Acción:** Realizar POST `/posts` con payload JSON:
 ```json
 {
@@ -47,7 +47,7 @@ Al finalizar este ejercicio, los participantes podrán:
 ```
 **Esperado:** Código HTTP 201. Respuesta incluye `id` asignado y datos correctos (`title`, `body`, `userId`).
 
-### CP02: Listar usuarios
+#### CP02: Listar usuarios
 
 **Acción:** Realizar `GET /users`.
 
@@ -59,9 +59,9 @@ Al finalizar este ejercicio, los participantes podrán:
 
 **Esperado:** Código HTTP 200. Cada comentario tiene campos `id`, `name`, `email` y `body`.
 
-💡 **Tip:**
-- Primero valida estos casos en Postman para confirmar que los endpoints funcionan.
-- Luego, puedes automatizar cada caso con **Rest Assured**, mapeando `CP01` a POST, `CP02` a GET de usuarios y `CP03` a GET de comentarios.
-
+💡 **Tips para Tester:**  
+- Lee la historia de usuario con atención antes de abrir Postman.  
+- Identifica el **objetivo del negocio** (qué se quiere lograr con la API).  
+- Esto te ayudará a diseñar pruebas que tengan sentido y no solo requests sueltos.  
 
 ### 👈 Volver al [Training](./README.md)

@@ -11,7 +11,7 @@
 ## ⚙ Requirements
 - Tener Python, Robot Framework y Requests Library instalados.  
 - Conexión a internet para probar APIs públicas.  
-- Herramienta para tomar notas (cuaderno, Google Docs o similar).  
+- Durante el entrenamiento no tomes apuntes, todo queda grabado. Foco total en los ejercicios.  
 
 ## 📂 Index
 
