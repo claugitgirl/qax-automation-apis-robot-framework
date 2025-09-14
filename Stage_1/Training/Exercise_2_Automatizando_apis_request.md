@@ -79,7 +79,6 @@ Listar Comentarios de un Post
 
 ```
 
-### 👈 Volver al [Training](./README.md)
 
 ### 💡 Tip:
 
@@ -88,3 +87,6 @@ Listar Comentarios de un Post
 - Luego automatiza cada caso con Robot Framework + Requests Library, siguiendo los ejemplos anteriores.
 
 - Mantén los tests independientes y usa variables y sesiones para mejorar la mantenibilidad.
+
+
+### 👈 Volver al [Training](./README.md)

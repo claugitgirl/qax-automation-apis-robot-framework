@@ -59,10 +59,9 @@ Al finalizar este ejercicio, los participantes podrán:
 
 **Esperado:** Código HTTP 200. Cada comentario tiene campos `id`, `name`, `email` y `body`.
 
-
-### 👈 Volver al [Training](./README.md)
-
 💡 **Tip:**
 - Primero valida estos casos en Postman para confirmar que los endpoints funcionan.
 - Luego, puedes automatizar cada caso con **Rest Assured**, mapeando `CP01` a POST, `CP02` a GET de usuarios y `CP03` a GET de comentarios.
 
+
+### 👈 Volver al [Training](./README.md)

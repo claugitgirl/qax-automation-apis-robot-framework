@@ -35,6 +35,7 @@ El objetivo es que los estudiantes comprendan cómo convertir pruebas manuales e
 
 
 ---
-### 👈 Volver al [Training](./README.md)
 
 💡 **Tip:** Antes de automatizar, siempre valida primero en Postman que los endpoints funcionen correctamente. Esto te ayuda a detectar errores de payload o URLs antes de escribir código.
+
+### 👈 Volver al [Training](./README.md)
