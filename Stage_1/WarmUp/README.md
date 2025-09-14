@@ -21,7 +21,7 @@ Antes de escribir código para pruebas, necesitamos tener Python listo.
 
 ### 🪟 Instalación en Windows:
 
-1. Ir a [https://www.python.org/downloads/](https://www.python.org/downloads/).
+1. Ir a [https://www.python.org/downloads/](https://www.python.org/downloads/){:target="_blank"}.
 2. Descargar la última versión estable.
 3. Durante la instalación, **marcar la casilla "Add Python to PATH"**.
 4. Verificar instalación:
@@ -47,9 +47,9 @@ Antes de escribir código para pruebas, necesitamos tener Python listo.
 
 Debes elegir una de las siguientes opciones según tu sistema operativo. En el enlace encontrarás el instalador correspondiente; simplemente descárgalo y sigue los pasos que se indican para completar la instalación.
 
-- [VS Code](https://code.visualstudio.com/Download) → Ligero, extensiones para Python y control de versiones.
+- [VS Code](https://code.visualstudio.com/Download){:target="_blank"} → Ligero, extensiones para Python y control de versiones.
 
-- [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/other.html) → Ideal si quieres un IDE especializado en Python.
+- [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/other.html){:target="_blank"} → Ideal si quieres un IDE especializado en Python.
 
 ### Configuración del Ambiente Virtual y Dependencias
 Un ambiente virtual en Python (virtual environment o venv) es un espacio aislado donde puedes instalar y manejar librerías sin que afecten a otras aplicaciones o proyectos en tu computador.
@@ -274,12 +274,12 @@ Una de las herramientas más usadas para esto es **Postman**.
 Tienes dos formas de usar Postman:  
 
 ### 🔹 Opción 1: Aplicación de escritorio  
-1. Ve a la página oficial: [postman](https://www.postman.com/downloads/)  
+1. Ve a la página oficial: [postman](https://www.postman.com/downloads/){:target="_blank"}  
 2. Descarga la versión para tu sistema operativo (Windows, Mac o Linux).  
 3. Instala la aplicación y crea una cuenta gratuita (necesaria para guardar colecciones en la nube).  
 
 ### 🔹 Opción 2: Cliente Online (sin instalar nada)  
-1. Ingresa a [a la version web](https://identity.getpostman.com/signup?continue=https%3A%2F%2Fgo.postman.co%2Fhome)  
+1. Ingresa a [a la version web](https://identity.getpostman.com/signup?continue=https%3A%2F%2Fgo.postman.co%2Fhome){:target="_blank"}  
 2. Haz clic en **Sign In** o **Sign Up** para registrarte.  
 3. Podrás usar Postman directamente en tu navegador con las mismas funcionalidades principales.  
 
