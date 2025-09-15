@@ -61,7 +61,7 @@ Realizamos las pruebas manuales en postman
 
 **Esperado:** Código HTTP 200. Cada comentario tiene campos `id`, `name`, `email` y `body`.
 
-### Casos de prueba de Apis en BDD
+### Casos de prueba de Apis en Gherkin
 
 ```
 Feature: Gestión de publicaciones y comentarios en la API JSONPlaceholder

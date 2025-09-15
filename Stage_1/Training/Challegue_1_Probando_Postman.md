@@ -1,5 +1,5 @@
 # Testing Apis en Postman
-En este ejercicio vamos a practicar la automatización y prueba de APIs usando la plataforma **[ReqRes](https://reqres.in/)**, una API pública para pruebas de usuarios y autenticación.  
+En este reto vamos a practicar la automatización y prueba de APIs usando la plataforma **[ReqRes](https://reqres.in/)**, una API pública para pruebas de usuarios y autenticación.  
 El objetivo es que los estudiantes construyan sus propios casos de prueba en **Postman**, explorando tanto operaciones de lectura (GET) como de escritura (POST) y validando respuestas de manera práctica.
 
 ---
@@ -27,7 +27,6 @@ El objetivo es que los estudiantes construyan sus propios casos de prueba en **P
 ---
 
 ### Instrucciones
-💡 **Objetivo del challenge:**  
 Usando **Postman** como herramienta de prueba, construye **tres casos de prueba** basados en la historia de usuario y criterios de aceptación:
 
 1. Realizar los casos de prueba en lenguaje Gherkin en un archivo ***.md***
