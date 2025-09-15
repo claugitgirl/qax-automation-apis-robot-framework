@@ -1,4 +1,4 @@
-# Exercise 01: Primer test de API – Historia de usuario y casos de pruebat
+# Exercise 01: Primer test de API – Historia de usuario y casos de pruebas
 
 En este ejercicio, vamos a sentar las bases para automatizar pruebas de APIs partiendo de una **historia de usuario real**.  
 El objetivo es que los participantes comprendan cómo definir criterios de aceptación claros y transformar esos criterios en **casos de prueba concretos**, listos para ejecutarse manualmente o automatizarse posteriormente con Rest Assured.
@@ -10,7 +10,7 @@ Al finalizar este ejercicio, los participantes podrán:
 - Prepararse para la automatización de pruebas de APIs de forma ordenada y escalable.
 ---
 
-## Historia de Usuario: Gestión de Publicaciones y Comentarios
+## Gestión de Publicaciones y Comentarios
 
 ### Historia de Usuario
 **Como** tester de APIs,  
@@ -36,6 +36,8 @@ Base_url: https://jsonplaceholder.typicode.com/
 
 ### Solucion
 
+Realizamos las pruebas manuales en postman
+
 #### CP01: Crear un nuevo post
 - **Acción:** Realizar POST `/posts` con payload JSON:
 ```json
@@ -58,6 +60,43 @@ Base_url: https://jsonplaceholder.typicode.com/
 **Acción:** Realizar `GET /comments?postId=1`.
 
 **Esperado:** Código HTTP 200. Cada comentario tiene campos `id`, `name`, `email` y `body`.
+
+### Casos de prueba de Apis en BDD
+
+```
+Feature: Gestión de publicaciones y comentarios en la API JSONPlaceholder
+  Como tester de APIs
+  Quiero validar los endpoints de posts, users y comments
+  Para asegurarme de que funcionan correctamente
+
+  Scenario: CP01 - Crear un nuevo post
+    Given la API está disponible en "https://jsonplaceholder.typicode.com"
+    When realizo una petición POST a "/posts" con el body:
+      """
+      {
+        "title": "Mi primer post",
+        "body": "Contenido de prueba",
+        "userId": 1
+      }
+      """
+    Then el código de respuesta debe ser 201
+    And la respuesta debe contener un campo "id"
+    And los campos "title", "body" y "userId" deben coincidir con lo enviado
+
+  Scenario: CP02 - Listar usuarios
+    Given la API está disponible en "https://jsonplaceholder.typicode.com"
+    When realizo una petición GET a "/users"
+    Then el código de respuesta debe ser 200
+    And la lista de usuarios no debe estar vacía
+    And cada usuario debe contener los campos "id", "name", "username" y "email"
+
+  Scenario: CP03 - Listar comentarios de un post
+    Given la API está disponible en "https://jsonplaceholder.typicode.com"
+    When realizo una petición GET a "/comments?postId=1"
+    Then el código de respuesta debe ser 200
+    And cada comentario debe contener los campos "id", "name", "email" y "body"
+
+```
 
 💡 **Tips para Tester:**  
 - Lee la historia de usuario con atención antes de abrir Postman.  
