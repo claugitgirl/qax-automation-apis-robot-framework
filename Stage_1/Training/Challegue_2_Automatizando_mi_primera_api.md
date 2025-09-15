@@ -12,5 +12,6 @@ El objetivo es que los estudiantes comprendan cómo convertir pruebas manuales e
     - Corre tus tests.
     - Asegúrate de que todos los tests pasen y los resultados sean consistentes.
     - Si algún test falla, revisa la URL, payload y los criterios de aceptación.
+4. Subir archivo .robot y reporte en ./Delivery
 
 ### 👈 Volver al [Training](./README.md)

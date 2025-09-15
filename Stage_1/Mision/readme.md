@@ -1,6 +1,4 @@
 # Misión: Automatización de APIs – Dog API 🐶
-
-## Introducción
 En esta misión vamos a explorar la **Dog API** ([https://dogapi.dog/api/v2](https://dogapi.dog/api/v2)), una API pública que proporciona información sobre razas, grupos y datos curiosos de perros.  
 El objetivo es que los participantes aprendan a transformar una historia de usuario y sus criterios de aceptación en **casos de prueba claros**, ejecutarlos primero manualmente en **Postman** y luego automatizarlos usando **Robot Framework + Requests Library**.
 
@@ -18,7 +16,7 @@ Al finalizar esta misión, los participantes podrán:
 
 ---
 
-## Criterios de Aceptación
+### Criterios de Aceptación
 
 Para el endpoint `/breeds`, cada objeto de raza debe cumplir con los siguientes criterios:
 
@@ -67,12 +65,13 @@ Para el endpoint `/breeds`, cada objeto de raza debe cumplir con los siguientes 
 ## Challenge para el estudiante
 
 💡 **Instrucciones:**
-1. Construir los casos de prueba que cubran todos los criterios de aceptación.
+1. Construir los casos de prueba que cubran todos los criterios de aceptación, en Gherkin
 2. Probar los casos primero en **Postman** para validar manualmente la respuesta de los endpoints.
 3. Automatizar los mismos casos usando **Robot Framework + Requests Library**, siguiendo buenas prácticas:
     - Validar códigos HTTP.
     - Verificar campos obligatorios en las respuestas.
     - Manejar listas de datos y propiedades anidadas (`attributes`, `relationships`).
+4. Subir archivo .robot, reporte de ejecucion y colección en postman a la carpeta ./Delivery
 
 **Mensaje para el estudiante:**
 > "Primero prueba los endpoints en Postman para familiarizarte con la estructura de la API. Luego automatiza los tests en Robot Framework, transformando cada caso de prueba manual en un test reproducible y confiable. Recuerda validar tanto códigos de estado como los campos importantes de cada respuesta."
