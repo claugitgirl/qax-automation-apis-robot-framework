@@ -63,7 +63,7 @@ Realizamos las pruebas manuales en postman
 
 ### Casos de prueba de Apis en Gherkin
 
-```
+```gherkin
 Feature: Gestión de publicaciones y comentarios en la API JSONPlaceholder
   Como tester de APIs
   Quiero validar los endpoints de posts, users y comments
