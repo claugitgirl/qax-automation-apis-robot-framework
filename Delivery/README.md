@@ -55,6 +55,11 @@ Cada carpeta de challenge debe contener:
 - Usa nombres claros para tus archivos.
 - No subas archivos innecesarios como `.DS_Store` o `node_modules`.
 - Si usas datos sensibles (como usuarios o contraseñas), asegúrate de que sean de prueba.
+- [Descargar GitHub Desktop](https://desktop.github.com/download/)
+
+## Instrucciones
+En este video se comparte un paso a paso para realizar las entregas usando GitHub Desktop 
+[![Ver video](https://img.youtube.com/vi/FwiW_vlTpV0/0.jpg)](https://youtu.be/FwiW_vlTpV0)
 
 ---
 
