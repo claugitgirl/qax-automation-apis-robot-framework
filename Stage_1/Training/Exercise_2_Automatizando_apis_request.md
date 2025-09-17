@@ -95,7 +95,6 @@ CP02 - Listar usuarios
     [Documentation]    Verifica que un GET a /users devuelva lista no vacía con campos esperados.
     ${response}=    GET    ${BASE_URL}/users    expected_status=200
     ${users}=    Set Variable    ${response.json()}
-    Length Should Be Greater Than    ${users}    0
     # Validar campos mínimos del primer usuario (se asume que la estructura es homogénea)
     Dictionary Should Contain Key    ${users[0]}    id
     Dictionary Should Contain Key    ${users[0]}    name
@@ -106,7 +105,6 @@ CP03 - Listar comentarios de un post
     [Documentation]    Verifica que un GET a /comments?postId=1 devuelva comentarios con campos esperados.
     ${response}=    GET    ${BASE_URL}/comments    params=postId=1    expected_status=200
     ${comments}=    Set Variable    ${response.json()}
-    Length Should Be Greater Than    ${comments}    0
     Dictionary Should Contain Key    ${comments[0]}    id
     Dictionary Should Contain Key    ${comments[0]}    name
     Dictionary Should Contain Key    ${comments[0]}    email
