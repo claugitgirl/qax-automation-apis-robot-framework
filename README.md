@@ -30,3 +30,10 @@ Al final del entrenamiento, los participantes podrán:
     - Creación de tests básicos para APIs RESTful.
     - Manejo de respuestas y validaciones.
 
+---
+## 🔗 Enlaces de Interés  
+
+- 📘 [Documentación oficial de Robot Framework](https://docs.robotframework.org/docs)  
+- 📖 [User Guide de Robot Framework](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#introduction)  
+- 📖 [Documentacion a las librerias CORE](https://robotframework.org/robotframework/#standard-libraries)  
+- 🔌 [Documentación de RequestsLibrary](https://marketsquare.github.io/robotframework-requests/doc/RequestsLibrary.html)  
