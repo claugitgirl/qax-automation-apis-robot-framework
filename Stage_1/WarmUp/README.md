@@ -437,7 +437,7 @@ Objetivo: practicar inicialización de variables, tipos de datos y funciones bá
 
    #### Instrucciones:
 
-   1. rea un archivo llamado mi_ficha.py.
+   1. Crea un archivo llamado mi_ficha.py.
 
    2. Dentro, guarda tu información en variables:
 
