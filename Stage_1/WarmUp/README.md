@@ -3,7 +3,7 @@
 
 ## Objetivo
 
-El objetivo de este entrenamiento es introducir a los participantes en la automatización de pruebas con un enfoque práctico y progresivo. Iniciaremos con la instalación de Python y Robot Framework, asegurando un entorno de trabajo correcto. Luego, revisaremos los conceptos básicos de Python, esenciales para comprender la lógica de programación aplicada al testing. También exploraremos el API Testing en Postman, entendiendo cómo funcionan los endpoints y cómo validar sus respuestas. Finalmente, se abordará la introducción a Robot Framework y la Requests Library, para estructurar pruebas de APIs reutilizables y escalables, fortaleciendo así el perfil profesional en QA.
+El objetivo de este calentamiento es introducir a los participantes en la automatización de pruebas con un enfoque práctico y progresivo. Iniciaremos con la instalación de Python y Robot Framework, asegurando un entorno de trabajo correcto. Luego, revisaremos los conceptos básicos de Python, esenciales para comprender la lógica de programación aplicada al testing. También exploraremos el API Testing en Postman, entendiendo cómo funcionan los endpoints y cómo validar sus respuestas. Finalmente, se abordará la introducción a Robot Framework y la Requests Library, para estructurar pruebas de APIs reutilizables y escalables, fortaleciendo así el perfil profesional en QA.
 
 
 ## Index
