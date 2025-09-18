@@ -465,9 +465,9 @@ Objetivo: familiarizarse con el flujo de trabajo de importar colecciones y ejecu
 
 #### Instrucciones:
 
-En la carpeta warmup/ de tu proyecto, guarda el archivo stage_1_warmup_qax.json.
+En la carpeta `warmup/`, busca el archivo stage_1_warmup_qax.json.
 
-1. Abre Postman en tu máquina/web
+1. Abre Postman en tu máquina o en el cliente web
 
 2. Haz clic en Import (arriba a la izquierda).
 
