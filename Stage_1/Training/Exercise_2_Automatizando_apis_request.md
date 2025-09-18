@@ -20,6 +20,8 @@ Al finalizar este ejercicio, los participantes podrán:
 ---
 
 ### Criterios de Aceptación
+
+**BaseUrl: https://jsonplaceholder.typicode.com"**
 1. **Crear un post**:
     - POST `/posts` debe devolver HTTP 201.
     - La respuesta debe contener `id` asignado y reflejar los datos enviados (`title`, `body`, `userId`).

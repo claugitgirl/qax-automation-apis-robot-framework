@@ -53,6 +53,8 @@ Debes elegir una de las siguientes opciones según tu sistema operativo. En el e
 
 - [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/other.html) → Ideal si quieres un IDE especializado en Python.
 
+Tambien debes instalar el plugin de **Robot Framework Language Server**
+
 ### Configuración del Ambiente Virtual y Dependencias
 Un ambiente virtual en Python (virtual environment o venv) es un espacio aislado donde puedes instalar y manejar librerías sin que afecten a otras aplicaciones o proyectos en tu computador.
 
