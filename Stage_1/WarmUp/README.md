@@ -8,14 +8,14 @@ El objetivo de este calentamiento es introducir a los participantes en la automa
 
 ## Index
 
-- [Preparando el Entorno para Python](#iPreparando-el-Entorno-para-Python) (Tiempo de lectura/practica: 10 minutos)  
-- [Instalación de IDE](#ide-recomendados)  (Tiempo de practica: 5 minutos)  
-- [Configuracion de ambiente virutal en Python](#configuración-del-ambiente-virtual-y-dependencias) (Tiempo de practica: 15 minutos)  
-- [Introducción a Python](#introducción-a-python--conceptos-básicos-) (Tiempo de lectura/practica: 25 minutos)  
--  [Introducción al API Testing con Postman](#introducción-al-api-testing-con-postman) (Tiempo de lectura/practica: 15 minutos) 
-- [Métodos principales de los servicios web (HTTP Methods)](#métodos-principales-de-los-servicios-web-http-methods) (Tiempo de lectura/practica: 8 minutos) 
-- [Estructura básica de un archivo en Robot Framework](#estructura-básica-de-un-archivo-en-robot-framework)(Tiempo de lectura/practica: 8 minutos) 
-- [Mini desafío](#mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
+1. [Preparando el Entorno para Python](#iPreparando-el-Entorno-para-Python) (Tiempo de lectura/practica: 10 minutos)  
+2. [Instalación de IDE](#ide-recomendados)  (Tiempo de practica: 5 minutos)  
+3. [Configuracion de ambiente virutal en Python](#configuración-del-ambiente-virtual-y-dependencias) (Tiempo de practica: 15 minutos)  
+4. [Introducción a Python](#introducción-a-python--conceptos-básicos-) (Tiempo de lectura/practica: 25 minutos)  
+5. [Introducción al API Testing con Postman](#introducción-al-api-testing-con-postman) (Tiempo de lectura/practica: 15 minutos) 
+6. [Métodos principales de los servicios web (HTTP Methods)](#métodos-principales-de-los-servicios-web-http-methods) (Tiempo de lectura/practica: 8 minutos) 
+7. [Estructura básica de un archivo en Robot Framework](#estructura-básica-de-un-archivo-en-robot-framework)(Tiempo de lectura/practica: 8 minutos) 
+8. [Mini desafío](#mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
 ---
 ## Preparando el Entorno para Python
 
