@@ -14,7 +14,7 @@ Al final del entrenamiento, los participantes podrán:
 - Integrar buenas prácticas en la automatización de APIs.  
 
 ---
-## 📚 Contenido  
+## 📚 Plan de estudio  
 
 ### 👣 [Stage_1](/Stage_1/README.md): Primer paso del ninja For Testing
     - Instalación de Python y Robot Framework.
@@ -30,3 +30,10 @@ Al final del entrenamiento, los participantes podrán:
     - Creación de tests básicos para APIs RESTful.
     - Manejo de respuestas y validaciones.
 
+---
+## 🔗 Enlaces de Interés  
+
+- 📘 [Documentación oficial de Robot Framework](https://docs.robotframework.org/docs)  
+- 📖 [User Guide de Robot Framework](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#introduction)  
+- 📖 [Documentacion a las librerias CORE](https://robotframework.org/robotframework/#standard-libraries)  
+- 🔌 [Documentación de RequestsLibrary](https://marketsquare.github.io/robotframework-requests/doc/RequestsLibrary.html)  

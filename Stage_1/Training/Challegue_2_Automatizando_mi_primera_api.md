@@ -6,12 +6,17 @@ El objetivo es que los estudiantes comprendan cómo convertir pruebas manuales e
 
 ## Instrucciones
 
-1. Crear un archivo .robot
-2. Escribe los Test Cases, agregando una correcta documentacion
-3. Ejecuta y verifica:
+1. Crear una carpeta para nuestro proyecto
+2. Crear un ambiente virtual
+3. Instalar las dependencias
+4. Crear un archivo .robot
+5. Escribe los Test Cases, agregando una correcta documentacion
+6. Ejecuta y verifica:
     - Corre tus tests.
     - Asegúrate de que todos los tests pasen y los resultados sean consistentes.
     - Si algún test falla, revisa la URL, payload y los criterios de aceptación.
-4. Subir archivo .robot y reporte en ./Delivery
+7. Subir archivo .robot y reporte en su carpeta correspondiente en el ./Delivery
+
+### importante no subir .venv, debe estar en el .gitignore
 
 ### 👈 Volver al [Training](./README.md)

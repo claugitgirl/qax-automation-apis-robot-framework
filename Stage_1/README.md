@@ -8,8 +8,8 @@ Al finalizar esta sesión, los participantes serán capaces de:
 ## 🎯 Goals  
 
 - Instalar y configurar Python, Robot Framework y Requests Library.  
-- Crear y manejar sesiones HTTP para mantener autenticación y contexto entre peticiones.  
-- Construir keywords reutilizables para simplificar tests complejos de APIs.  
+- Entendimiento basico de las variables de python 
+- Construir archivo robot utilizando las secciónes basicas  
 - Validar respuestas, códigos de estado y contenido de APIs de manera eficiente.  
 - Aplicar buenas prácticas en la automatización de pruebas de APIs.  
 
@@ -18,7 +18,7 @@ Al finalizar esta sesión, los participantes serán capaces de:
 ## 📂 Index  
 
 - [Warm Up #1](./WarmUp/README.md) – Instalación y configuración inicial de Robot Framework y Requests Library. 
-- [Training #1](./Training/README.md) – Sesiones HTTP, keywords reutilizables y ejemplos prácticos de tests de APIs.   
-- [Misión #1](./Mision/README.md) – Ejercicios integrales para automatizar endpoints reales usando Robot Framework.  
+- [Training #1](./Training/README.md) – Postman, Casos en Gherkin y mi primer test automatizado usando Robot Framework.   
+- [Mission #1](./Mission/README.md) – Ejercicios integrales para automatizar endpoints reales usando Robot Framework.  
 
 ### 👈 Volver al [Inicio](../README.md)

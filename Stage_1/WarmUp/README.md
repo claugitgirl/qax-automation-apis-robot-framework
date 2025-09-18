@@ -1,21 +1,21 @@
-# WarmpUp 1 - Configuración local e introducción a Python/Robot Framework
+# 🌱 WarmpUp 1 - Configuración local e introducción a Python/Robot Framework
 
 
 ## Objetivo
 
-El objetivo de este entrenamiento es introducir a los participantes en la automatización de pruebas con un enfoque práctico y progresivo. Iniciaremos con la instalación de Python y Robot Framework, asegurando un entorno de trabajo correcto. Luego, revisaremos los conceptos básicos de Python, esenciales para comprender la lógica de programación aplicada al testing. También exploraremos el API Testing en Postman, entendiendo cómo funcionan los endpoints y cómo validar sus respuestas. Finalmente, se abordará la introducción a Robot Framework y la Requests Library, para estructurar pruebas de APIs reutilizables y escalables, fortaleciendo así el perfil profesional en QA.
+El objetivo de este calentamiento es introducir a los participantes en la automatización de pruebas con un enfoque práctico y progresivo. Iniciaremos con la instalación de Python y Robot Framework, asegurando un entorno de trabajo correcto. Luego, revisaremos los conceptos básicos de Python, esenciales para comprender la lógica de programación aplicada al testing. También exploraremos el API Testing en Postman, entendiendo cómo funcionan los endpoints y cómo validar sus respuestas. Finalmente, se abordará la introducción a Robot Framework y la Requests Library, para estructurar pruebas de APIs reutilizables y escalables, fortaleciendo así el perfil profesional en QA.
 
 
 ## Index
 
-- [Preparando el Entorno para Python](#iPreparando-el-Entorno-para-Python) (Tiempo de lectura/practica: 10 minutos)  
-- [Instalación de IDE](#ide-recomendados)  (Tiempo de practica: 5 minutos)  
-- [Configuracion de ambiente virutal en Python](#configuración-del-ambiente-virtual-y-dependencias) (Tiempo de practica: 15 minutos)  
-- [Introducción a Python](#introducción-a-python--conceptos-básicos-) (Tiempo de lectura/practica: 25 minutos)  
--  [Introducción al API Testing con Postman](#introducción-al-api-testing-con-postman) (Tiempo de lectura/practica: 15 minutos) 
-- [Métodos principales de los servicios web (HTTP Methods)](#métodos-principales-de-los-servicios-web-http-methods) (Tiempo de lectura/practica: 8 minutos) 
-- [Estructura básica de un archivo en Robot Framework](#estructura-básica-de-un-archivo-en-robot-framework)(Tiempo de lectura/practica: 8 minutos) 
-- [Mini desafío](#mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
+1. [Preparando el Entorno para Python](#iPreparando-el-Entorno-para-Python) (Tiempo de lectura/practica: 10 minutos)  
+2. [Instalación de IDE](#ide-recomendados)  (Tiempo de practica: 5 minutos)  
+3. [Configuracion de ambiente virutal en Python](#configuración-del-ambiente-virtual-y-dependencias) (Tiempo de practica: 15 minutos)  
+4. [Introducción a Python](#introducción-a-python--conceptos-básicos-) (Tiempo de lectura/practica: 25 minutos)  
+5. [Introducción al API Testing con Postman](#introducción-al-api-testing-con-postman) (Tiempo de lectura/practica: 15 minutos) 
+6. [Métodos principales de los servicios web (HTTP Methods)](#métodos-principales-de-los-servicios-web-http-methods) (Tiempo de lectura/practica: 8 minutos) 
+7. [Estructura básica de un archivo en Robot Framework](#estructura-básica-de-un-archivo-en-robot-framework)(Tiempo de lectura/practica: 8 minutos) 
+8. [Mini desafío](#mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
 ---
 ## Preparando el Entorno para Python
 
@@ -439,7 +439,7 @@ Objetivo: practicar inicialización de variables, tipos de datos y funciones bá
 
    #### Instrucciones:
 
-   1. rea un archivo llamado mi_ficha.py.
+   1. Crea un archivo llamado mi_ficha.py.
 
    2. Dentro, guarda tu información en variables:
 
@@ -467,9 +467,9 @@ Objetivo: familiarizarse con el flujo de trabajo de importar colecciones y ejecu
 
 #### Instrucciones:
 
-En la carpeta warmup/ de tu proyecto, guarda el archivo stage_1_warmup_qax.json.
+En la carpeta `warmup/`, busca el archivo stage_1_warmup_qax.json.
 
-1. Abre Postman en tu máquina/web
+1. Abre Postman en tu máquina o en el cliente web
 
 2. Haz clic en Import (arriba a la izquierda).
 

@@ -1,5 +1,5 @@
-# Misión: Automatización de APIs – Dog API 🐶
-En esta misión vamos a explorar la **Dog API** ([https://dogapi.dog/api/v2](https://dogapi.dog/api/v2)), una API pública que proporciona información sobre razas, grupos y datos curiosos de perros.  
+# Mission: Automatización de APIs – Dog API 🐶
+En esta misión vamos a explorar la **Dog API** ([Doc Apis](https://dogapi.dog/docs/api-v2)), una API pública que proporciona información sobre razas, grupos y datos curiosos de perros.  
 El objetivo es que los participantes aprendan a transformar una historia de usuario y sus criterios de aceptación en **casos de prueba claros**, ejecutarlos primero manualmente en **Postman** y luego automatizarlos usando **Robot Framework + Requests Library**.
 
 Al finalizar esta misión, los participantes podrán:
