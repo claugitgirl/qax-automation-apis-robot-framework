@@ -1,4 +1,4 @@
-# WarmpUp 1 - Configuración local e introducción a Python/Robot Framework
+# 🌱 WarmpUp 1 - Configuración local e introducción a Python/Robot Framework
 
 
 ## Objetivo
