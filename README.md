@@ -14,7 +14,7 @@ Al final del entrenamiento, los participantes podrán:
 - Integrar buenas prácticas en la automatización de APIs.  
 
 ---
-## 📚 Contenido  
+## 📚 Plan de estudio  
 
 ### 👣 [Stage_1](/Stage_1/README.md): Primer paso del ninja For Testing
     - Instalación de Python y Robot Framework.
