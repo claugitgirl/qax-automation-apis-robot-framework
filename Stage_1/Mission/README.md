@@ -62,9 +62,8 @@ Para el endpoint `/breeds`, cada objeto de raza debe cumplir con los siguientes 
 
 ---
 
-## Challenge para el estudiante
+## 💡 **Instrucciones:**
 
-💡 **Instrucciones:**
 1. Construir los casos de prueba que cubran todos los criterios de aceptación, en Gherkin
 2. Probar los casos primero en **Postman** para validar manualmente la respuesta de los endpoints.
 3. Automatizar los mismos casos usando **Robot Framework + Requests Library**, siguiendo buenas prácticas:
@@ -73,7 +72,7 @@ Para el endpoint `/breeds`, cada objeto de raza debe cumplir con los siguientes 
     - Manejar listas de datos y propiedades anidadas (`attributes`, `relationships`).
 4. Subir archivo .robot, reporte de ejecucion y colección en postman a la carpeta ./Delivery
 
-**Mensaje para el estudiante:**
+**Mensaje para el aprendiz:**
 > "Primero prueba los endpoints en Postman para familiarizarte con la estructura de la API. Luego automatiza los tests en Robot Framework, transformando cada caso de prueba manual en un test reproducible y confiable. Recuerda validar tanto códigos de estado como los campos importantes de cada respuesta."
 
 ---
