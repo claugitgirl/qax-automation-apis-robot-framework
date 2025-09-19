@@ -43,7 +43,7 @@ Piensa en los símbolos como emojis escondidos:
 - `%` = **cosas externas**, como config del sistema.
 ### 🔹 Dónde Definirlas
 
-- 1. En la sección `*** Variables ***`  
+- En la sección `*** Variables ***`  
    👉 disponibles en todo el archivo (suite variables).  
    ```robot
       *** Variables ***
@@ -51,7 +51,7 @@ Piensa en los símbolos como emojis escondidos:
       @{FRAMEWORK}   Robot Framework     Selenium Web Driver     Playwright
       &{MENTOR}     nombres=Luis Carlos     apellidos=Marín campos     email=luiscarlos@qaxpert.com
    ```
-- 2. Dentro de un Test Case o Keyword
+- Dentro de un Test Case o Keyword
     👉 son temporales, viven solo ahí.  
 
    ```robot
@@ -61,7 +61,7 @@ Piensa en los símbolos como emojis escondidos:
          Log    ${mensaje}
 
    ```
-- 3. Cambiando su alcance con keywords:
+- Cambiando su alcance con keywords:
 
    Set Test Variable → vive durante el test.
 
