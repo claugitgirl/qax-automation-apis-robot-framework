@@ -20,7 +20,7 @@ El objetivo de este calentamiento es que tengas una visión clara y práctica de
 
 Imagina que estás armando una caja de herramientas 🧰 para tus pruebas automatizadas. Cada herramienta la guardas con un nombre para poder usarla después, y no andar repitiendo todo de nuevo.  
 Eso mismo son las **variables**: valores que guardamos con un nombre para poder reutilizarlos en cualquier parte de nuestros tests.
-![variables-robot-framework](Variables-Robot-Framework.png)
+
 
 ### 🔹 Tipos de Variables
 
@@ -148,6 +148,12 @@ Validar Login Exitoso
     # Aqui el resto de codigo
 
 ```
+
+---
+
+![variables-robot-framework](Variables-Robot-Framework.png)
+
+---
 
 ## 2. Uso de keywords (Palabras Claves)
 
