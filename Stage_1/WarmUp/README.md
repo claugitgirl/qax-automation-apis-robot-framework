@@ -1,14 +1,10 @@
 # 🌱 WarmpUp 1 - Configuración local e introducción a Python/Robot Framework
 
-
-## Objetivo
-
 El objetivo de este calentamiento es introducir a los participantes en la automatización de pruebas con un enfoque práctico y progresivo. Iniciaremos con la instalación de Python y Robot Framework, asegurando un entorno de trabajo correcto. Luego, revisaremos los conceptos básicos de Python, esenciales para comprender la lógica de programación aplicada al testing. También exploraremos el API Testing en Postman, entendiendo cómo funcionan los endpoints y cómo validar sus respuestas. Finalmente, se abordará la introducción a Robot Framework y la Requests Library, para estructurar pruebas de APIs reutilizables y escalables, fortaleciendo así el perfil profesional en QA.
-
 
 ## Index
 
-1. [Preparando el Entorno para Python](#iPreparando-el-Entorno-para-Python) (Tiempo de lectura/practica: 10 minutos)  
+1. [Preparando el Entorno para Python](#Preparando-el-Entorno-para-Python) (Tiempo de lectura/practica: 10 minutos)  
 2. [Instalación de IDE](#ide-recomendados)  (Tiempo de practica: 5 minutos)  
 3. [Configuracion de ambiente virutal en Python](#configuración-del-ambiente-virtual-y-dependencias) (Tiempo de practica: 15 minutos)  
 4. [Introducción a Python](#introducción-a-python--conceptos-básicos-) (Tiempo de lectura/practica: 25 minutos)  
@@ -16,6 +12,7 @@ El objetivo de este calentamiento es introducir a los participantes en la automa
 6. [Métodos principales de los servicios web (HTTP Methods)](#métodos-principales-de-los-servicios-web-http-methods) (Tiempo de lectura/practica: 8 minutos) 
 7. [Estructura básica de un archivo en Robot Framework](#estructura-básica-de-un-archivo-en-robot-framework)(Tiempo de lectura/practica: 8 minutos) 
 8. [Mini desafío](#mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
+9. [Tips Ninja For Testing](#-tip-ninja-for-testing)
 ---
 ## Preparando el Entorno para Python
 
@@ -480,7 +477,7 @@ En la carpeta `warmup/`, busca el archivo stage_1_warmup_qax.json.
 Ejecuta al menos una petición de la colección para confirmar que la importación fue exitosa.
 
 
-💡 **Tip para testers:**  
+## 💡 **Tip Ninja For Testing:**  
 
 - En Postman, usa **variables de entorno** para cambiar fácilmente entre `dev`, `qa` y `prod`.  
 

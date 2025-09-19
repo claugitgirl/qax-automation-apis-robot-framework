@@ -10,8 +10,8 @@ Capacitar a los participantes en la automatización de APIs, enfocándose en: se
 Al final del entrenamiento, los participantes podrán:  
 - Instalar y configurar Python, Robot Framework y Requests Library.  
 - Crear y manejar sesiones HTTP para mantener contexto entre peticiones.  
-- Construir keywords reutilizables para simplificar tests complejos.  
-- Integrar buenas prácticas en la automatización de APIs.  
+- Construir un proyecto base para automatizar pruebas en APIS Rest en Robot Framework
+- Integrar buenas prácticas en el Api Testing. 
 
 ---
 ## 📚 Plan de estudio  
@@ -23,12 +23,12 @@ Al final del entrenamiento, los participantes podrán:
     - Introducción a Robot Framework y Requests Library
     - Escribiendo mi primer caso de prueba automatizado en Apis.
 
-### 👀 Stage_2: Agudizando la visión del ninja 
-    - Variables en Robot Framework
-    - Keywords (Palabras claves) en Robot framework
+### 👀 [Stage_2](/Stage_2/README.md): Agudizando la visión del ninja 
+    - Variables y Keywords (Palabras claves) en Robot Framework
     - Estructura de un proyecto de Robot Framework.
-    - Creación de tests básicos para APIs RESTful.
-    - Manejo de respuestas y validaciones.
+    - Ejercicios usando Token en el Header
+    - Generacion de Request dinamicos
+    - Validaciones de respuestas JSON.
 
 ---
 ## 🔗 Enlaces de Interés  
