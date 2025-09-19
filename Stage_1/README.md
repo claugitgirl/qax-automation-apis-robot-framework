@@ -7,11 +7,11 @@ Al finalizar esta sesión, los participantes serán capaces de:
 
 ## 🎯 Goals  
 
-- Instalar y configurar Python, Robot Framework y Requests Library.  
-- Entendimiento basico de las variables de python 
-- Construir archivo robot utilizando las secciónes basicas  
-- Validar respuestas, códigos de estado y contenido de APIs de manera eficiente.  
-- Aplicar buenas prácticas en la automatización de pruebas de APIs.  
+    - Instalar y configurar Python, Robot Framework y Requests Library.  
+    - Entendimiento basico de las variables de python 
+    - Construir archivo robot utilizando las secciónes basicas  
+    - Validar respuestas, códigos de estado y contenido de APIs de manera eficiente.  
+    - Aplicar buenas prácticas en la automatización de pruebas de APIs.  
 
 ---
 
