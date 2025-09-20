@@ -8,18 +8,20 @@ El objetivo de este calentamiento es que tengas una visión clara y práctica de
 
 ## Index
 
-1. [Uso de variables nativas](#1-uso-de-variables-nativas) (Tiempo de lectura/practica: 10 minutos)  
-2. [Uso de keywords (Palabras Claves)](#2-uso-de-keywords-palabras-claves) (Tiempo de lectura/practica: 10 minutos)  
-3. [Estructura Test cases](#3-estructura-test-cases) (Tiempo de lectura/practica: 10 minutos)  
-4. [Estructura de un proyecto](#4-estructura-de-un-proyecto) (Tiempo de lectura/practica: 10 minutos) 
-5. [Keywords más importantes de la Requests Library](#5-keywords-más-importantes-de-la-requests-library) (Tiempo de lectura/practica: 10 minutos) 
-6. [Keywords clave de librerías core](#6-keywords-clave-de-librerías-core-builtin-collections-y-string)
-7. [Header en HTTP](#7-header-en-http) (Tiempo de lectura/practica: 10 minutos) 
-8. [Mini desafío](#8-mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
+1. [Uso de variables nativas](#1-uso-de-variables-nativas) (Tiempo de lectura/practica: 20 minutos)  
+2. [Uso de keywords (Palabras Claves)](#2-uso-de-keywords-palabras-claves) (Tiempo de lectura/practica: 15 minutos)  
+3. [Estructura Test cases](#3-estructura-test-cases) (Tiempo de lectura/practica: 15 minutos)  
+4. [Estructura de un proyecto](#4-estructura-de-un-proyecto) (Tiempo de lectura/practica: 20 minutos) 
+5. [Keywords más importantes de la Requests Library](#5-keywords-principales-de-la-requests-library) (Tiempo de lectura/practica: 12 minutos) 
+6. [Keywords clave de librerías core](#6-keywords-clave-de-librerías-core-builtin-collections-y-string)(Tiempo de lectura/practica: 15 minutos) 
+7. [Header en HTTP](#7-header-en-http) (Tiempo de lectura/practica: 12 minutos) 
+8. [Mini desafío](#8-mini-desafío)(Tiempo de lectura/practica: 40 minutos) 
 9. [Tips Ninja For Testing](#-tip-ninja-for-testing)
+
+> ⏲️ Tiempo total aprox 2 horas y 29 minutos
 ---
 
-## 1.Uso de variables nativas
+## 1. Uso de variables nativas
 
 Imagina que estás armando una caja de herramientas 🧰 para tus pruebas automatizadas. Cada herramienta la guardas con un nombre para poder usarla después, y no andar repitiendo todo de nuevo.  
 Eso mismo son las **variables**: valores que guardamos con un nombre para poder reutilizarlos en cualquier parte de nuestros tests.
@@ -158,7 +160,7 @@ Validar Login Exitoso
 
 ---
 
-## 2.Uso de keywords (Palabras Claves)
+## 2. Uso de keywords (Palabras Claves)
 
 
 Los **User Keywords** son como funciones que tú mismo creas para **reutilizar pasos** en tus pruebas.  
@@ -350,7 +352,7 @@ Probar API Login
 - No mezcles muchas responsabilidades en un solo keyword. Mejor: un keyword que obtiene el dato, otro que lo valida.
 
 
-## 3.Estructura Test cases 
+## 3. Estructura Test cases 
 
 ### 📌 ¿Qué es un Test Case?
 
@@ -371,7 +373,6 @@ Un test case es una prueba automatizada:
    - Debe describir qué se está validando.
 
    - Ejemplo: Validar Login Exitoso.
-
 #### 2. [Documentation]
 
    - Explica el objetivo de la prueba.
@@ -403,7 +404,6 @@ Un test case es una prueba automatizada:
 ${resp}    GET    https://api.ejemplo.com/login
 Should Be Equal As Integers    ${resp.status_code}    200
 ```
-
 #### 5. Variables de salida (cuando necesitas capturar un valor)
 
    Puedes guardar resultados de keywords en variables.
@@ -412,7 +412,7 @@ Should Be Equal As Integers    ${resp.status_code}    200
 ```robot
 ${token}    Extraer Token    ${resp}
 ```
-#### 6 🔑 Elementos en un Test Case con argumentos
+#### 6 .Elementos en un Test Case con argumentos
 
    - Un argumento en un test case es un valor que puedes pasar desde fuera para que la prueba sea flexible.
    -  En vez de escribir 10 test cases para 10 usuarios, defines un solo test que recibe el usuario como argumento.
@@ -443,7 +443,7 @@ Validar Login Con Credenciales
 - Evita más de 3 o 4 argumentos, si son demasiados, mejor pásalos en un diccionario/JSON.
 - Documenta siempre qué significa cada argumento.
 
-## 4.Estructura de un proyecto
+## 4. Estructura de un proyecto
 
 Cuando creas un proyecto en Robot, no todo va en un solo archivo. Lo organizamos en carpetas para que sea ordenado, reutilizable y fácil de mantener. 
 
@@ -550,16 +550,16 @@ Variables    ../data/users.yaml
 Robot necesita saber dónde buscar los recursos, librerías y variables.
 Tienes varias formas:
 
-#### a) Usar rutas relativas
-```robot
-*** Settings ***
-Resource    ../resources/common.resource
-Variables   ../data/users.yaml
-```
+   #### a) Usar rutas relativas
+   ```robot
+   *** Settings ***
+   Resource    ../resources/common.resource
+   Variables   ../data/users.yaml
+   ```
 
-> El problema es que cuando tienes muchas carpetas, terminas con rutas llenas de ../../.
+   > El problema es que cuando tienes muchas carpetas, terminas con rutas llenas de ../../.
 
-### b) Usar --pythonpath (recomendado ✅)
+   #### b) Usar --pythonpath (recomendado ✅)
 
 Si corres los tests desde la raíz, puedes decirle a Robot dónde buscar:
 
@@ -600,7 +600,7 @@ robot --pythonpath . tests/
 
 - Evita rutas absolutas → siempre mejor --pythonpath . o ${CURDIR}.
 
-## 5 .Keywords principales de la Requests Library
+## 5. Keywords principales de la Requests Library
 
 Todas la documentacion la puede ver [aqui](https://marketsquare.github.io/robotframework-requests/doc/RequestsLibrary.html)
 
@@ -672,7 +672,7 @@ Eliminar Usuario
 - Usar ${resp.json()} para inspeccionar el contenido.
 - Empezar probando con APIs públicas como jsonplaceholder.typicode.com.
 
-## 6 .Keywords clave de librerías core (BuiltIn, Collections y String)
+## 6. Keywords clave de librerías core (BuiltIn, Collections y String)
 
 Robot Framework viene con librerías Core, que son esenciales para cualquier tipo de test. Las más usadas son:
 
@@ -793,7 +793,7 @@ Should Contain    ${email_lower}    reqres.in
 - Combina todo: BuiltIn para validar status y flujo, Collections para datos, String para texto.
 - Crea variables para endpoints y parámetros, así tus tests son fáciles de mantener y reusar.
 
-## 7.Header en HTTP 
+## 7. Header en HTTP 
 Un Header (o encabezado) es información adicional que se envía junto con la solicitud o respuesta de una API. No es el contenido principal, sino metadatos que indican cómo interpretar o manejar la solicitud/respuesta.
 
 Piensa en el Header como la carta de presentación de tu petición: dice quién eres, qué esperas, cómo quieres los datos, etc.
@@ -862,7 +862,7 @@ GET User With Header
 - Valida headers en la respuesta: algunas APIs devuelven información útil como Content-Type o X-RateLimit-Remaining.
 - Debugging fácil: imprime headers cuando algo falla; muchas veces el error viene de un header mal escrito.
 
-## 8 .Mini desafío
+## 8. Mini desafío
 
 ### Historia de Usuario:
 
