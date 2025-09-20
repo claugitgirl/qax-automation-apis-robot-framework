@@ -1,6 +1,9 @@
 # 🌱 WarmpUp 2 - Uso de Variables, keywords y estructuras de proyecto.
 
-El objetivo de este calentamiento es que tengas una visión clara y práctica de cómo estructurar pruebas automatizadas con Robot Framework en el contexto de APIs, entendiendo desde lo más básico hasta lo más usado en proyectos reales: aprenderás a manejar variables (simples, listas y diccionarios) para reutilizar datos; a diferenciar los tipos de keywords (propias, de librerías externas y personalizadas) y cómo usarlas estratégicamente; a organizar correctamente un proyecto y trabajar con argumentos para hacer tus casos de prueba más dinámicos; además, exploraremos las keywords más importantes de la Requests Library.
+El objetivo de este calentamiento es que tengas una visión clara y práctica de cómo estructurar pruebas automatizadas con Robot Framework en el contexto de APIs, entendiendo desde lo más básico hasta lo más usado en proyectos reales: 
+  - Aprenderás a manejar variables (simples, listas y diccionarios) para reutilizar datos; a diferenciar los tipos de keywords (propias, de librerías externas y personalizadas)
+  - Cómo usarlas estratégicamente; a organizar correctamente un proyecto y trabajar con argumentos para hacer tus casos de prueba más dinámicos.
+  - Exploraremos las keywords más importantes de la Requests Library.
 
 
 ## Index
