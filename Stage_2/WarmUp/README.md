@@ -168,6 +168,8 @@ Validar Login Exitoso
 Los **User Keywords** son como funciones que tú mismo creas para **reutilizar pasos** en tus pruebas.  
 Su sintaxis es muy parecida a la de los **Test Cases**.  
 
+[Documentación oficial](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#variables)
+
 ### 🔹 Tipos de Keywords en Robot Framework
 
 En Robot Framework, los **keywords** son los bloques básicos de construcción para escribir pruebas.  
@@ -307,7 +309,6 @@ Validar Estado de Respuesta
 
 En Robot Framework, los keywords también pueden devolver valores `RETUN`. Esto es clave cuando necesitas usar el resultado en otro paso o test case.
 
-[Documentación oficial](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#variables)
 
 #### 📌 ¿Cuándo un keyword devuelve un valor?
 
