@@ -234,7 +234,7 @@ Probar API con Requests
    - Debe ser **claro y descriptivo**.  
    - Ejemplo: `Validar Respuesta de API`.
 
-##### 2. [Arguments]
+##### 2. `[Arguments]`
    - Se usan para recibir datos desde el test case.  
    - Sintaxis: `${variable}`.  
    - Puedes definir valores por defecto con `=`.  
@@ -243,7 +243,7 @@ Probar API con Requests
 ```robot
   [Arguments]    ${usuario}    ${clave}=1234
 ``` 
-##### 3. [Documentation]
+##### 3. `[Documentation]`
 
    - Es la descripción del keyword.
 
@@ -253,7 +253,7 @@ Probar API con Requests
 
 - Ejemplo:
 ```robot
-[Documentation]    Verifica el código de estado de la respuesta.
+   [Documentation]    Verifica el código de estado de la respuesta.
 ```
 
 #### 4. Cuerpo (los pasos)
@@ -304,6 +304,8 @@ Validar Estado de Respuesta
 ### 🔄 Keywords con Return en Robot Framework
 
 En Robot Framework, los keywords también pueden devolver valores `RETUN`. Esto es clave cuando necesitas usar el resultado en otro paso o test case.
+
+[Documentación oficial](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#variables)
 
 #### 📌 ¿Cuándo un keyword devuelve un valor?
 
@@ -358,6 +360,8 @@ Probar API Login
 
 ## 3. Estructura Test cases 
 
+[Documentación oficial](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#creating-test-cases)
+
 ### 📌 ¿Qué es un Test Case?
 
 Un test case es una prueba automatizada:
@@ -370,14 +374,14 @@ Un test case es una prueba automatizada:
 
 ### 🔑 Elementos principales de un test case
 
-####  1. Nombre del Test Case
+#### 1. Nombre del Test Case
 
    - Identifica la prueba.
 
    - Debe describir qué se está validando.
 
    - Ejemplo: Validar Login Exitoso.
-#### 2. [Documentation]
+#### 2. `[Documentation]`
 
    - Explica el objetivo de la prueba.
 
@@ -385,9 +389,9 @@ Un test case es una prueba automatizada:
 
 - Ejemplo:
 ```robot
-[Documentation]    Prueba que un usuario válido pueda iniciar sesión en la API.
+   [Documentation]    Prueba que un usuario válido pueda iniciar sesión en la API.
 ```
-#### 3. [Tags] (opcional pero recomendado)
+#### 3. `[Tags]` (opcional pero recomendado)
 
 - Etiquetas que clasifican tus pruebas.
 
@@ -680,12 +684,18 @@ Eliminar Usuario
 
 Robot Framework viene con librerías Core, que son esenciales para cualquier tipo de test. Las más usadas son:
 
-1. BuiltIn – Funciones generales para todo tipo de tests
+1. BuiltIn – Funciones generales para todo tipo de tests.   
+
+   [Documentación Oficial](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html)
 
 2. Collections – Funciones para manejar listas y diccionarios
 
+   [Documentación Oficial](https://robotframework.org/robotframework/latest/libraries/Collections.html)
+
 3. String – Funciones para manipular cadenas de texto
 
+   [Documentación Oficial](https://robotframework.org/robotframework/latest/libraries/String.html)
+   
 ### 1️⃣ Librería BuiltIn
 
 Es como tu navaja suiza de Robot Framework. Trae keywords que sirven para verificar, imprimir, esperar, y manejar el flujo del test.
