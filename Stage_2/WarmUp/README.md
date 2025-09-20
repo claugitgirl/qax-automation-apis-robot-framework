@@ -26,6 +26,8 @@ El objetivo de este calentamiento es que tengas una visión clara y práctica de
 Imagina que estás armando una caja de herramientas 🧰 para tus pruebas automatizadas. Cada herramienta la guardas con un nombre para poder usarla después, y no andar repitiendo todo de nuevo.  
 Eso mismo son las **variables**: valores que guardamos con un nombre para poder reutilizarlos en cualquier parte de nuestros tests.
 
+[Documentación Oficial](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#variables)
+
 
 ### 🔹 Tipos de Variables
 
@@ -695,7 +697,7 @@ Robot Framework viene con librerías Core, que son esenciales para cualquier tip
 3. String – Funciones para manipular cadenas de texto
 
    [Documentación Oficial](https://robotframework.org/robotframework/latest/libraries/String.html)
-   
+
 ### 1️⃣ Librería BuiltIn
 
 Es como tu navaja suiza de Robot Framework. Trae keywords que sirven para verificar, imprimir, esperar, y manejar el flujo del test.
