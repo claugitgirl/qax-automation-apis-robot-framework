@@ -12,11 +12,11 @@ El objetivo de este calentamiento es que tengas una visión clara y práctica de
 5. [Keywords más importantes de la Requests Library](#5-keywords-más-importantes-de-la-requests-library) (Tiempo de lectura/practica: 10 minutos) 
 6. [Keywords clave de librerías core](#6-keywords-clave-de-librerías-core-builtin-collections-y-string)
 7. [Header en HTTP](#7-header-en-http) (Tiempo de lectura/practica: 10 minutos) 
-8. [Mini desafío](#mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
+8. [Mini desafío](#8-mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
 9. [Tips Ninja For Testing](#-tip-ninja-for-testing)
 ---
 
-## 1. Uso de variables nativas
+## 1.Uso de variables nativas
 
 Imagina que estás armando una caja de herramientas 🧰 para tus pruebas automatizadas. Cada herramienta la guardas con un nombre para poder usarla después, y no andar repitiendo todo de nuevo.  
 Eso mismo son las **variables**: valores que guardamos con un nombre para poder reutilizarlos en cualquier parte de nuestros tests.
@@ -155,7 +155,7 @@ Validar Login Exitoso
 
 ---
 
-## 2. Uso de keywords (Palabras Claves)
+## 2.Uso de keywords (Palabras Claves)
 
 
 Los **User Keywords** son como funciones que tú mismo creas para **reutilizar pasos** en tus pruebas.  
@@ -347,7 +347,7 @@ Probar API Login
 - No mezcles muchas responsabilidades en un solo keyword. Mejor: un keyword que obtiene el dato, otro que lo valida.
 
 
-## 3. Estructura Test cases 
+## 3.Estructura Test cases 
 
 ### 📌 ¿Qué es un Test Case?
 
@@ -440,7 +440,7 @@ Validar Login Con Credenciales
 - Evita más de 3 o 4 argumentos, si son demasiados, mejor pásalos en un diccionario/JSON.
 - Documenta siempre qué significa cada argumento.
 
-## 4. Estructura de un proyecto
+## 4.Estructura de un proyecto
 
 Cuando creas un proyecto en Robot, no todo va en un solo archivo. Lo organizamos en carpetas para que sea ordenado, reutilizable y fácil de mantener. 
 
@@ -597,7 +597,7 @@ robot --pythonpath . tests/
 
 - Evita rutas absolutas → siempre mejor --pythonpath . o ${CURDIR}.
 
-## 5. Keywords principales de la Requests Library
+## 5 .Keywords principales de la Requests Library
 
 Todas la documentacion la puede ver [aqui](https://marketsquare.github.io/robotframework-requests/doc/RequestsLibrary.html)
 
@@ -669,7 +669,7 @@ Eliminar Usuario
 - Usar ${resp.json()} para inspeccionar el contenido.
 - Empezar probando con APIs públicas como jsonplaceholder.typicode.com.
 
-## 6. Keywords clave de librerías core (BuiltIn, Collections y String)
+## 6 .Keywords clave de librerías core (BuiltIn, Collections y String)
 
 Robot Framework viene con librerías Core, que son esenciales para cualquier tipo de test. Las más usadas son:
 
@@ -790,84 +790,139 @@ Should Contain    ${email_lower}    reqres.in
 - Combina todo: BuiltIn para validar status y flujo, Collections para datos, String para texto.
 - Crea variables para endpoints y parámetros, así tus tests son fáciles de mantener y reusar.
 
-## 7. Header en HTTP 
+## 7.Header en HTTP 
+Un Header (o encabezado) es información adicional que se envía junto con la solicitud o respuesta de una API. No es el contenido principal, sino metadatos que indican cómo interpretar o manejar la solicitud/respuesta.
 
-## 8 . Mini desafío
+Piensa en el Header como la carta de presentación de tu petición: dice quién eres, qué esperas, cómo quieres los datos, etc.
 
-Los mini desafíos están diseñados para que pongas en práctica conceptos clave de automatización y testing de manera rápida y enfocada. No son proyectos largos, sino ejercicios concretos que te ayudarán a reforzar habilidades y a perder el miedo a la práctica.
+### 1️⃣ Tipos de Headers más comunes
 
-### 1. Python 🐍
-Objetivo: practicar inicialización de variables, tipos de datos y funciones básicas (print, type, len, input).
+#### Authorization
 
-   #### Instrucciones:
+- Para identificar al usuario o aplicación que hace la petición.
 
-   1. Crea un archivo llamado mi_ficha.py.
+- Ejemplo: Token Bearer para autenticación
 
-   2. Dentro, guarda tu información en variables:
+```makefile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsIn...
+```
+#### Content-Type
 
-      - Tu nombre (str)
+Indica el tipo de datos que estamos enviando en la petición.
 
-      - Tu edad (int)
+Ejemplo: JSON, XML, form-data
+```pgsql
+Content-Type: application/json
+```
 
-      - Si estás estudiando automatizacion en apis (bool)
+#### Accept
 
-      - Tu lista de hobbies (list)
+- Indica el tipo de datos que esperamos recibir en la respuesta.
+```bash
+Accept: application/json
+```
 
-   3. Muestra la información en pantalla con print().
+#### User-Agent
 
-   4. Usa type() para imprimir el tipo de cada variable.
+- Indica qué cliente está haciendo la petición (por ejemplo, navegador o script).
 
-   5. Pregunta al usuario con input() cuál es su hobby favorito y agrega ese hobby a tu lista.
+#### Custom Headers
 
-   6. Muestra cuántos hobbies hay en total usando len().
+- Muchas APIs piden headers específicos, como X-API-KEY o X-Correlation-ID.
 
-   7. Cambiar el valor de edad sumándole 1 (como si hubieras cumplido años) y vuelve a mostrarlo en pantalla.
+### 2️⃣ Cómo usar Headers en pruebas de APIs
 
-### 2. Postman 📨
+- Siempre revisa la documentación de la API: cada servicio puede requerir headers distintos.
 
-Objetivo: familiarizarse con el flujo de trabajo de importar colecciones y ejecutar requests.
+- Agrégalos a tu request según el tipo de prueba:
 
-#### Instrucciones:
+   - GET, POST, PUT, DELETE
+   - Autenticación, tipo de contenido, filtros, etc.
 
-En la carpeta `warmup/`, busca el archivo stage_1_warmup_qax.json.
+- Ejemplo en Robot Framework con Requests Library:
 
-1. Abre Postman en tu máquina o en el cliente web
+```robot
+*** Variables ***
+${BASE_URL}     https://reqres.in/api
+${HEADERS}      {"Content-Type": "application/json", "Authorization": "Bearer abc123"}
 
-2. Haz clic en Import (arriba a la izquierda).
+*** Test Cases ***
+GET User With Header
+    ${response}=    GET Request    ${BASE_URL}/users/2    headers=${HEADERS}
+    Log    ${response.status_code}
+    Log    ${response.json()}
+```
 
-3. Selecciona Upload Files y carga el archivo warmup_collection.json.
+###  ✅ Buenas practicas
+- Headers cambian según entorno: Dev, QA, Prod → mantén variables para cada ambiente.
+- Autenticación siempre en header, nunca en body, salvo que la API indique lo contrario.
+- Valida headers en la respuesta: algunas APIs devuelven información útil como Content-Type o X-RateLimit-Remaining.
+- Debugging fácil: imprime headers cuando algo falla; muchas veces el error viene de un header mal escrito.
 
-4. Verifica que la colección Api Testing - QAXPERT aparece en tu panel izquierdo.
+## 8 .Mini desafío
 
-Ejecuta al menos una petición de la colección para confirmar que la importación fue exitosa.
+### Historia de Usuario:
 
+Como tester, quiero poder crear un post, consultar un post específico y listar todos los posts, para validar que la API responde correctamente.
+
+### Criterios de aceptación
+
+1. Crear un post (POST /posts):
+   - Status code: 201
+   - Campos devueltos: id, title, body, userId
+
+2. Obtener un post (GET /posts/1):
+   - Status code: 200
+   - Campos devueltos: id, title, body, userId
+3.  Listar posts (GET /posts):
+   - Status code: 200
+   - La respuesta debe ser una lista de posts
+
+4. Crear un proyecto estructurado con:
+   - Test cases documentados, tags y con argumentos (si es necesario)
+   - Usar variables para endpoints y payload en archivos `.resource`
+   - Usar keywords reutilizables, con documentacion 
+  
 ---
 
 ## 💡 **Tip Ninja For Testing:**  
 
-### 1. Uso de variables en Robot Framework  
-- 📝 Usa variables para no repetir valores (URLs, tokens, datos de prueba).  
-- 🔑 Prefiere `${variables}` para valores simples y `@{listas}` cuando necesites manejar varios datos.  
-- 💡 Truco: guarda el `token` de autenticación en una variable y reutilízalo en todos los tests.  
+### 1️⃣ Usar `Run Keyword And Ignore Error`
 
-### 2. Tipos de keywords y sus características  
-- 📦 Los keywords son como funciones: si un paso lo repites más de 2 veces → conviértelo en keyword.  
-- 🎯 Divide keywords en: *acciones* (ej. “Hacer Login”) y *validaciones* (ej. “Verificar Respuesta OK”).  
-- 🤖 Usa keywords propios + keywords de librerías → combina lo mejor de ambos mundos.  
+   - Cuando una API puede fallar temporalmente, evita que todo el test se detenga.
 
-### 3. Estructura de un proyecto en Robot Framework  
-- 🗂️ Separa en carpetas: `tests/`, `resources/`, `variables/`. Así no tendrás caos.  
-- ⚡ Usa un `resource.robot` con todos los keywords comunes → menos repetición.  
-- 🛠️ Mantén un archivo de configuración con la URL base, así puedes cambiar de ambiente (dev, qa, prod) fácil.  
+   ```robot
+   ${result}=    Run Keyword And Ignore Error    GET Request    ${BASE_URL}/posts/9999    headers=${HEADERS}
+   Log    Resultado: ${result}
+   ````
+   > Permite inspeccionar errores sin detener la ejecución completa.
 
-### 4. Test cases y argumentos  
-- 📋 Nombra tus test cases como una frase clara: *“Crear cuenta con datos válidos”*.  
-- ⚡ Usa argumentos en tus keywords para que sean dinámicos → más reusables.  
-- 💡 Truco: si un test se parece al otro, usa el mismo keyword pero pásale diferentes argumentos.  
+### 2️⃣ Guardar datos de un test para usar en otro
 
-### 5. Ejecuta tus pruebas con la opción `-d` 
-   Para generar reportes y logs detallados que te muestran TODO lo que pasó.  
+   - Puedes crear un recurso y luego usar su ID en otro test case.
+   ```robot
+   ${post_id}=    Get From Dictionary    ${response.json()}    id
+   Set Suite Variable    ${POST_ID}    ${post_id}
+   ``` 
+   >Facilita la integración de tests relacionados.
 
--
+### 3️⃣ Validar respuestas JSON anidadas con loops
+   - Cuando la API devuelve listas dentro de diccionarios, puedes iterar y validar varios elementos.
+   ```robot
+   @{comments}=    Get From Dictionary    ${response.json()}    comments
+   FOR    ${comment}    IN    @{comments}
+      Should Contain    ${comment['body']}    important
+   END
+   ```
+   >Evita repetir código y permite validar todos los elementos de la respuesta.
+
+### 4️⃣ Probar headers y status sin payload
+   - Antes de enviar datos complejos, prueba la API solo con headers para entender la respuesta.
+   ```robot
+   ${response}=    GET Request    ${BASE_URL}/posts    headers=${HEADERS}
+   Log Response    ${response}
+   Validate Status Code    ${response}    200
+   ```
+   >Te ayuda a familiarizarte con la API antes de automatizar casos más complejos.
 
 ### 👈 Volver al [Stage 2](../README.md)
