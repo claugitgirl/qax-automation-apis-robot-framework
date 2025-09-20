@@ -13,6 +13,8 @@ El objetivo de este calentamiento es introducir a los participantes en la automa
 7. [Estructura básica de un archivo en Robot Framework](#estructura-básica-de-un-archivo-en-robot-framework)(Tiempo de lectura/practica: 8 minutos) 
 8. [Mini desafío](#mini-desafío)(Tiempo de lectura/practica: 35 minutos) 
 9. [Tips Ninja For Testing](#-tip-ninja-for-testing)
+
+> ⏱ Tiempo Aproximado = 121 minutos → 2 horas con 1 minuto
 ---
 ## Preparando el Entorno para Python
 

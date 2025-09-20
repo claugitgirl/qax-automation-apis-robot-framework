@@ -18,7 +18,7 @@ El objetivo de este calentamiento es que tengas una visión clara y práctica de
 8. [Mini desafío](#8-mini-desafío)(Tiempo de lectura/practica: 40 minutos) 
 9. [Tips Ninja For Testing](#-tip-ninja-for-testing)
 
-> ⏲️ Tiempo total aprox 2 horas y 29 minutos
+> ⏱ Tiempo Aproximado = 2 horas y 29 minutos
 ---
 
 ## 1. Uso de variables nativas
@@ -156,7 +156,7 @@ Validar Login Exitoso
 
 ---
 
-![variables-robot-framework](Variables-Robot-Framework.png)
+![variables-robot-framework](variables.png)
 
 ---
 
@@ -350,6 +350,10 @@ Probar API Login
 - Nombra bien la variable de salida para que sea entendible.
 
 - No mezcles muchas responsabilidades en un solo keyword. Mejor: un keyword que obtiene el dato, otro que lo valida.
+
+---
+
+![keywords-framework](keywords.png)
 
 
 ## 3. Estructura Test cases 
@@ -861,6 +865,10 @@ GET User With Header
 - Autenticación siempre en header, nunca en body, salvo que la API indique lo contrario.
 - Valida headers en la respuesta: algunas APIs devuelven información útil como Content-Type o X-RateLimit-Remaining.
 - Debugging fácil: imprime headers cuando algo falla; muchas veces el error viene de un header mal escrito.
+
+
+![Header-http](header.png)
+-- 
 
 ## 8. Mini desafío
 
