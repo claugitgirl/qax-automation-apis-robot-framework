@@ -120,6 +120,12 @@ robotframework-requests==0.9.7
 robotframework-jsonlibrary ==0.5
 ```
 
+- Ejecutar el comando para instalar
+
+```bash
+pip install -r requirements.txt
+```
+
 - Escribir el `data/post.json`para el body 
 
 ```json
@@ -145,48 +151,31 @@ robotframework-jsonlibrary ==0.5
     ### 1. Crear y activar entorno virtual
 
   🪟 En **Windows**:
-
-  ```bash
+  
+  bash
   python -m venv venv
   venv\Scripts\activate
-  ```
+  
 
   🍎 En Mac/Linux:
-
-  ```bash
+  bash
   python3 -m venv venv
   source venv/bin/activate
-  ```
+  
 
   ###  2. Instalar dependencias
 
-  ```bash
+  bash
   pip install -r requirements.txt
-  ```
+  
 
   ### ▶️ Ejecutar pruebas
   Ejecutar todas las pruebas y guardar resultados en la carpeta output:
 
-  ```bash
+  bash
   robot -d output tests/
-  ```
+  
 ```
-
-###  2. Instalar dependencias
-
-```bash
-pip install -r requirements.txt
-```
-
-### ▶️ Ejecutar pruebas
-Ejecutar todas las pruebas y guardar resultados en la carpeta output:
-
-```bash
-robot -d output tests/
-```
-
-```
-
 
 #### 6️⃣ Definir variables globales `resource/variables/setup`
 
