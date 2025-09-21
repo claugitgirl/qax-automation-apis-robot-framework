@@ -37,37 +37,42 @@ Base_url: https://jsonplaceholder.typicode.com/
 ### Archivo Robot
 
 ```robot
-Feature: Gestión de publicaciones y comentarios en la API JSONPlaceholder
-  Como tester de APIs
-  Quiero validar los endpoints de posts, users y comments
-  Para asegurarme de que funcionan correctamente
+*** Settings ***
+Library    RequestsLibrary
+Library    Collections
 
-  Scenario: CP01 - Crear un nuevo post
-    Given la API está disponible en "https://jsonplaceholder.typicode.com"
-    When realizo una petición POST a "/posts" con el body:
-      """
-      {
-        "title": "Mi primer post",
-        "body": "Contenido de prueba",
-        "userId": 1
-      }
-      """
-    Then el código de respuesta debe ser 201
-    And la respuesta debe contener un campo "id"
-    And los campos "title", "body" y "userId" deben coincidir con lo enviado
+*** Variables ***
+${BASE_URL}    https://jsonplaceholder.typicode.com
 
-  Scenario: CP02 - Listar usuarios
-    Given la API está disponible en "https://jsonplaceholder.typicode.com"
-    When realizo una petición GET a "/users"
-    Then el código de respuesta debe ser 200
-    And la lista de usuarios no debe estar vacía
-    And cada usuario debe contener los campos "id", "name", "username" y "email"
+*** Test Cases ***
+CP01 - Crear un nuevo post
+    [Documentation]    Verifica que un POST a /posts cree un recurso y devuelva 201 con datos correctos.
+    ${payload}=    Create Dictionary    title=Mi primer post    body=Contenido de prueba    userId=1
+    ${response}=    POST    ${BASE_URL}/posts    json=${payload}    expected_status=201
+    # Validaciones sobre el body
+    Dictionary Should Contain Key    ${response.json()}    id
+    Should Be Equal    ${response.json()}[title]    Mi primer post
+    Should Be Equal    ${response.json()}[body]     Contenido de prueba
+    Should Be Equal As Integers    ${response.json()}[userId]    1
 
-  Scenario: CP03 - Listar comentarios de un post
-    Given la API está disponible en "https://jsonplaceholder.typicode.com"
-    When realizo una petición GET a "/comments?postId=1"
-    Then el código de respuesta debe ser 200
-    And cada comentario debe contener los campos "id", "name", "email" y "body"
+CP02 - Listar usuarios
+    [Documentation]    Verifica que un GET a /users devuelva lista no vacía con campos esperados.
+    ${response}=    GET    ${BASE_URL}/users    expected_status=200
+    ${users}=    Set Variable    ${response.json()}
+    # Validar campos mínimos del primer usuario (se asume que la estructura es homogénea)
+    Dictionary Should Contain Key    ${users[0]}    id
+    Dictionary Should Contain Key    ${users[0]}    name
+    Dictionary Should Contain Key    ${users[0]}    username
+    Dictionary Should Contain Key    ${users[0]}    email
+
+CP03 - Listar comentarios de un post
+    [Documentation]    Verifica que un GET a /comments?postId=1 devuelva comentarios con campos esperados.
+    ${response}=    GET    ${BASE_URL}/comments    params=postId=1    expected_status=200
+    ${comments}=    Set Variable    ${response.json()}
+    Dictionary Should Contain Key    ${comments[0]}    id
+    Dictionary Should Contain Key    ${comments[0]}    name
+    Dictionary Should Contain Key    ${comments[0]}    email
+    Dictionary Should Contain Key    ${comments[0]}    body
 
 ```
 ### 🛠️ Paso a paso: Crear un proyecto con Robot Framework + Requests Library
@@ -149,7 +154,8 @@ pip install -r requirements.txt
 
 ```robot
 *** settings ***
-Documentacion Variables de configuraciones url y endpoint del ambiente de pruebas
+Documentation  Variables de configuraciones url y endpoint del ambiente de pruebas
+
 
 *** Variables ***
 ${BASE_URL}      https://jsonplaceholder.typicode.com
@@ -161,9 +167,9 @@ ${ENPOINT_POST}  posts
 
 ```robot 
 *** Settings ***
-Documentacion Acciones para realizar una petición tipo POST
+Documentation  Acciones para realizar una petición tipo POST
 Library    RequestsLibrary
-Variables  ../variables/setup.resource
+Resource  ../variables/setup.resource
 
 *** Keywords ***
 Crear Sesion Autenticada
