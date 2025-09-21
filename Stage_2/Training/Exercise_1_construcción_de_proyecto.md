@@ -133,8 +133,13 @@ api_testing_robot_qax/
 robotframework==7.3.2
 robotframework-requests==0.9.7
 ```
+##### Crear y activar el ambiente virtual
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
 
-- Instalación (dentro del venv):
+- realizar la instalación:
 
 ```bash
 pip install -r requirements.txt
