@@ -1,9 +1,9 @@
 # Exercise 01: Primer test de API – Historia de usuario y casos de pruebas
 
 En este ejercicio, vamos a sentar las bases para automatizar pruebas de APIs partiendo de una **historia de usuario real**.  
-El objetivo es que los participantes comprendan cómo definir criterios de aceptación claros y transformar esos criterios en **casos de prueba concretos**, listos para ejecutarse manualmente o automatizarse posteriormente con Rest Assured.
+El objetivo es que el aprendiz comprenda cómo definir criterios de aceptación claros y transformar esos criterios en **casos de prueba concretos**, listos para ejecutarse manualmente o automatizarse posteriormente con Robot Framework.
 
-Al finalizar este ejercicio, los participantes podrán:
+Al finalizar este ejercicio, el ninja podra
 - Entender cómo se estructura una historia de usuario para pruebas de APIs.
 - Identificar criterios de aceptación que sean medibles y verificables.
 - Definir casos de prueba claros que cubran escenarios básicos de GET y POST.

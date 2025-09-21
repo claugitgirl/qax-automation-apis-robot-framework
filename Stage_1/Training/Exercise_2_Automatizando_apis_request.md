@@ -1,9 +1,9 @@
 # Primer test automatizado con Request Library Python
 
 En este ejercicio, vamos a sentar las bases para automatizar pruebas de APIs usando **Robot Framework** y la **Requests Library**.  
-El objetivo es que los participantes comprendan cómo definir criterios de aceptación claros y transformar esos criterios en **tests automatizados concretos**, listos para ejecutarse en Robot Framework.
+El objetivo es que el aprendiz comprenda cómo definir criterios de aceptación claros y transformar esos criterios en **tests automatizados concretos**, listos para ejecutarse en Robot Framework.
 
-Al finalizar este ejercicio, los participantes podrán:
+Al finalizar este ejercicio, el ninja podra:
 - Entender cómo se estructura una historia de usuario para pruebas de APIs.
 - Identificar criterios de aceptación que sean medibles y verificables.
 - Definir y automatizar casos de prueba claros para escenarios básicos de GET y POST.
@@ -112,7 +112,7 @@ CP03 - Listar comentarios de un post
     Dictionary Should Contain Key    ${comments[0]}    email
     Dictionary Should Contain Key    ${comments[0]}    body
 ```
-
+> Guardar el archivo con la extensión `.robot`
 
 ### 💡 Tip para tester:
 
