@@ -54,26 +54,6 @@ CP01 - Crear un nuevo post
     Should Be Equal    ${response.json()}[title]    Mi primer post
     Should Be Equal    ${response.json()}[body]     Contenido de prueba
     Should Be Equal As Integers    ${response.json()}[userId]    1
-
-CP02 - Listar usuarios
-    [Documentation]    Verifica que un GET a /users devuelva lista no vacía con campos esperados.
-    ${response}=    GET    ${BASE_URL}/users    expected_status=200
-    ${users}=    Set Variable    ${response.json()}
-    # Validar campos mínimos del primer usuario (se asume que la estructura es homogénea)
-    Dictionary Should Contain Key    ${users[0]}    id
-    Dictionary Should Contain Key    ${users[0]}    name
-    Dictionary Should Contain Key    ${users[0]}    username
-    Dictionary Should Contain Key    ${users[0]}    email
-
-CP03 - Listar comentarios de un post
-    [Documentation]    Verifica que un GET a /comments?postId=1 devuelva comentarios con campos esperados.
-    ${response}=    GET    ${BASE_URL}/comments    params=postId=1    expected_status=200
-    ${comments}=    Set Variable    ${response.json()}
-    Dictionary Should Contain Key    ${comments[0]}    id
-    Dictionary Should Contain Key    ${comments[0]}    name
-    Dictionary Should Contain Key    ${comments[0]}    email
-    Dictionary Should Contain Key    ${comments[0]}    body
-
 ```
 ### 🛠️ Paso a paso: Crear un proyecto con Robot Framework + Requests Library
 
@@ -130,69 +110,102 @@ api_testing_robot_qax/
 └── README.md
 
 ```
-#### 5️⃣ Definir dependencias en `requirements.txt``
+#### 5️⃣ Definir las dependencias, data y readme
 
-- Escribir la dependencias con sus versiones
+-  Escribir la dependencias con sus versiones en `requirements.txt`
 
 ```txt
 robotframework==7.3.2
 robotframework-requests==0.9.7
-```
-##### Crear y activar el ambiente virtual
-```bash
-python -m venv venv
-venv\Scripts\activate
+robotframework-jsonlibrary ==0.5
 ```
 
-- realizar la instalación:
+- Escribir el `data/post.json`para el body 
 
-```bash
-pip install -r requirements.txt
+```json
+{
+  "title": "QAX: Apis con Robot Framework",
+  "body": "Automatizando como un Ninja For Testing",
+  "userId": 420
+}
+
 ```
 
-#### 6️⃣ Definir variables globales `resources/variables/setup`
+- Escribir el `README.md`
+
+```markdown
+
+
+#### 6️⃣ Definir variables globales `resource/variables/setup`
 
 ```robot
 *** settings ***
 Documentation  Variables de configuraciones url y endpoint del ambiente de pruebas
 
-
 *** Variables ***
-${BASE_URL}      https://jsonplaceholder.typicode.com
-${ENPOINT_POST}  posts
+${BASE_URL}         https://jsonplaceholder.typicode.com
+${POST}    /posts
+&{HEADERS}     Content-Type=application/json
 
 ```
 
-#### 7️⃣ Crear keywords reutilizables `resources/doPost.resource``
+#### 7️⃣ Crear el archivo keyword para realizar el Post `resource/doPost.resource``
 
 ```robot 
 *** Settings ***
 Documentation  Acciones para realizar una petición tipo POST
 Library    RequestsLibrary
+Library    JSONLibrary
+Library    Collections
 Resource  ../variables/setup.resource
 
-*** Keywords ***
-Crear Sesion Autenticada
-    Create Session    json_api    ${BASE_URL}    headers={"Authorization": "${TOKEN}"}
+*** Variables ***
+${ENDPOINT_POST}    ${BASE_URL}${POST}
+${DATA_PATH}       ${EXECDIR}${/}data
+${payload_filename}  post.json
 
-Validar Respuesta Exitosa
-    [Arguments]    ${response}
-    Should Be Equal As Integers    ${response.status_code}    200
+*** Keywords ***
+El usuario crea un nuevo post
+    [Documentation]  El usuario crea un nuevo post en el endpoint /posts utilizando
+            ...  el método POST y un cuerpo JSON por defecto.
+    ${payload_path}=    Set Variable    ${DATA_PATH}${/}${payload_filename}
+    ${payload}=    Load JSON From File    ${payload_path}
+    ${response}=   POST    url=${ENDPOINT_POST}    json=${payload}   headers=${HEADERS}
+    Set Global Variable    ${response}
+    Set Global Variable    ${payload}
+
+El código de respuesta debe ser 201
+    [Documentation]   Valida el estado de la respuesta
+    Status Should Be    201    ${response}
+
+La respuesta debe contener un campo "id"
+    [Documentation]  Valida que la respuesta contenga la llave id
+    Dictionary Should Contain Key    ${response.json()}    id
+
+Los campos "title", "body" y "userId" deben coincidir con lo enviado
+    [Documentation]  Valida que los valores del response corresponde el payload incial
+    Should Be Equal    ${response.json()}[title]    ${payload}[title]
+    Should Be Equal    ${response.json()}[body]     ${payload}[body]
+    Should Be Equal As Integers    ${response.json()}[userId]     ${payload}[userId]
 ```
-#### 8️⃣ Escribir un test de ejemplo `tests/test_api.robot``
+
+#### 8️⃣ Crear el Test Case utilizando la Keyword `tests/test_post_api.robot``
 
 ```robot 
-
 *** Settings ***
-Resource    ../resources/api_keywords.resource
+Documentation  Pruebas para el endpoint /posts de la API JSONPlaceholder
+Resource    ../resource/keywords/doPost.resource
 
 *** Test Cases ***
-Probar Obtener Usuario
-    [Documentation]    GET a /users/1 usando token
-    Crear Sesion Autenticada
-    ${resp}=    GET On Session    json_api    /users/1
-    Validar Respuesta Exitosa    ${resp}
-    Log    ${resp.json()}
+Validar creación exitosa de un nuevo post
+    [Documentation]  Este caso de prueba verifica que, al crear un nuevo post,
+                ...  se recibe una respuesta con código 201, que contiene un campo "id" generado
+                ...  y que los campos "title", "body" y "userId" coinciden con la información enviada.
+    When El usuario crea un nuevo post
+    Then El código de respuesta debe ser 201
+        And La respuesta debe contener un campo "id"
+        And Los campos "title", "body" y "userId" deben coincidir con lo enviado
+
 
 ```
 #### 9️⃣ Ejecutar las pruebas

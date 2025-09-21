@@ -32,7 +32,6 @@ Al final del entrenamiento, los participantes podrán:
 
 ---
 ## 🔗 Enlaces de Interés  
-
 - 📖 [Introducción a JSON (W3Schools)](https://www.w3schools.com/js/js_json_intro.asp)  
 - 📖 [Conceptos básicos de Java (Oracle Docs)](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html)  
 - 📖 [Qué es una API (MDN)](https://developer.mozilla.org/es/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)  
@@ -43,3 +42,4 @@ Al final del entrenamiento, los participantes podrán:
 - 📖 [User Guide de Robot Framework](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#introduction)  
 - 📖 [Documentacion a las librerias CORE](https://robotframework.org/robotframework/#standard-libraries)  
 - 🔌 [Documentación de RequestsLibrary](https://marketsquare.github.io/robotframework-requests/doc/RequestsLibrary.html)  
+- 📖 [Documentacion de JSONLibrary](https://robotframework-thailand.github.io/robotframework-jsonlibrary/JSONLibrary.html)  
