@@ -84,7 +84,7 @@ cd api_testing_robot_qax
 ```bash 
 mkdir tests resource data
 ```
-- Crear carpetas en el `resources`:
+- Crear carpetas en el `resource`:
 ```bash
 cd resource
 mkdir variables keywords
@@ -94,7 +94,7 @@ mkdir variables keywords
 ```kotli
   api_testing_robot_qax/
   ├── tests/
-  ├── resources/
+  ├── resource/
   │   ├── keywords
   │   └── variables
   ├── data/
@@ -104,8 +104,8 @@ mkdir variables keywords
 
 ```bash
   touch tests/test_post_api.robot
-  touch resources/keywords/doPost.resource
-  touch resources/variables/setup.resoruce
+  touch resource/keywords/doPost.resource
+  touch resource/variables/setup.resoruce
   touch data/post.json
   touch requirements.txt
   touch README.md
