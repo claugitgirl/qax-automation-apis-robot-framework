@@ -23,15 +23,6 @@ Base_url: https://jsonplaceholder.typicode.com/
 1. **Crear un post**:
     - POST `/posts` debe devolver HTTP 201.
     - La respuesta debe contener `id` asignado y reflejar los datos enviados (`title`, `body`, `userId`).
-
-2. **Listar usuarios**:
-    - GET `/users` debe devolver HTTP 200.
-    - La lista no debe estar vacía y cada usuario debe tener `id`, `name`, `username` y `email`.
-
-3. **Listar comentarios de un usuario**:
-    - GET `/comments?postId={id}` debe devolver HTTP 200.
-    - Cada comentario debe contener `id`, `name`, `email` y `body`.
-
 ---
 
 ### Archivo Robot
