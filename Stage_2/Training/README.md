@@ -1,11 +1,11 @@
 # Training #2: Creacion de proyecto real  🐍✨
 
 ## 🎯 Goals
-    - Construir **keywords reutilizables** para simplificar la automatización de pruebas de APIs.  
-    - Definir y gestionar **variables dinámicas** para manejar tokens y datos de prueba.  
-    - Validar **respuestas JSON**, códigos de estado y headers en peticiones API.  
-    - Organizar un proyecto con la **estructura de carpetas recomendada** (`tests/`, `resources/`, `data/`).  
-    - Aplicar **buenas prácticas** en la escritura y mantenimiento de casos de prueba.  
+    - Construir keywords reutilizables para simplificar la automatización de pruebas de APIs.  
+    - Definir y gestionar variables dinámicas para manejar tokens y datos de prueba.  
+    - Validar respuestas JSON, códigos de estado y headers en peticiones API.  
+    - Organizar un proyecto con la estructura de carpetas recomendada (tests/, resources/`, data/).  
+    - Aplicar buenas prácticas en la escritura y mantenimiento de casos de prueba.  
 
 
 ## ⚙ Requirements
