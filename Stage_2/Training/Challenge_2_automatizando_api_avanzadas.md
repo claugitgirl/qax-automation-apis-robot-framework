@@ -35,35 +35,35 @@ En este reto, vamos a automatizar un flujo completo de interacción con la API d
 ## Casos de prueba
 
 1. Crear usuario con datos inválidos
+```
+    Dado: Enviar POST /Account/v1/User con:
 
-  Dado: Enviar POST /Account/v1/User con:
+    userName vacío o
 
-  userName vacío o
+    password que no cumple reglas.
 
-  password que no cumple reglas.
+    Entonces: Verificar que la API responda HTTP 400.
 
-  Entonces: Verificar que la API responda HTTP 400.
-
-  Resultado esperado: status_code == 400 y el cuerpo contiene información de error.
-
+    Resultado esperado: status_code == 400 y el cuerpo contiene información de error.
+```
 2. Generar token con credenciales inválidas
-
+```
   Dado: Usar credenciales incorrectas.
 
   Entonces: Verificar que la API responda HTTP 200.
 
   Resultado esperado: status_code en {200} y mensaje de autenticación fallida.`User authorization failed.`
-
+```
 3. Acceso protegido sin token o con token inválido
-
+```
   Dado: Realizar petición sin header Authorization o con Bearer <invalid>.
 
   Entonces: Verificar que la API responda HTTP 401
 
   Resultado esperado: status_code en {401} y el cuerpo contiene mensaje de acceso denegado. `User not authorized!` y code `1200`
-
+```
 4. Buscar libro y agregarlo a un usuario
-
+```
   Dado: Realizar GET /Books o endpoint equivalente para obtener la lista de libros, Extraer el primer ISBN del primer libro del array de resultados
 
   Cuando: Realiza la peticion para agregar el libro a un usuario
@@ -71,7 +71,7 @@ En este reto, vamos a automatizar un flujo completo de interacción con la API d
   Entonces: Usar ese ISBN para enviar POST /BookStore/v1/Book/ y agregar un nuevo libro al usuario.
 
   Resultado esperado:  Status code 201.   Verificar que la respuesta confirme que el libro fue agregado es correctamente.
-
+```
 ## Instrucciones
 
 > Usar el proyecto creado en el entrenamiento
