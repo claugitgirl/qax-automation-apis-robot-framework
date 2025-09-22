@@ -1,4 +1,4 @@
-# Challenge 2: Mi prmera Automatizacion de Apis en Request Library.
+# Challenge 2: Automatizando un flujo completo usando Token
 
 En este reto, vamos a automatizar un flujo completo de interacción con la API de libros: desde buscar un libro, extraer el ISBN del primer libro de la lista, hasta agregarlo a un usuario existente. El objetivo es que aprendas a combinar operaciones GET y POST, manejar respuestas JSON y usar valores dinámicos de un request en otro, todo de manera práctica y reproducible en tus tests de automatización.
 
