@@ -202,7 +202,7 @@ Cada caja tiene un propósito: una sirve para números, otra para texto, otra pa
 | `tuple`      | (1,2,3)| Tuplas ordenadas e inmutables |
 | `dict`       | {"nombre":"Ana", "edad":25} | Diccionarios con pares clave-valor |
 
-![Tipo de datos principales](Tipos_de_datos_en_Python.png)
+![Tipo de datos principales](/Assets/Stage_1/WarmUp/Tipos_de_datos_en_Python.png)
 
 ### 3. Inicialización de variables
 Una variable es como una etiqueta que le pones a una caja para recordar qué guardaste allí.
@@ -295,7 +295,7 @@ Un **request** es una solicitud que haces a una API (ejemplo: pedir usuarios, cr
 1. Abre Postman.  
 2. Haz clic en **New → HTTP Request**.  
 
-![Crear nuevo request](new_request.png)
+![Crear nuevo request](/Assets/Stage_1/WarmUp/new_request.png)
 
 3. Elige el método HTTP (ejemplo: `GET`, `POST`, `PUT`, `DELETE`).  
 4. Escribe la URL de la API. Ejemplo: https://jsonplaceholder.typicode.com/posts
@@ -320,7 +320,7 @@ Esto permite compartir pruebas fácilmente dentro de un equipo.
 5. Verás la colección lista en el panel lateral, lista para ejecutar las pruebas.  
 
 
-![Importar nueva colección](new_collection.png)
+![Importar nueva colección](/Assets/Stage_1/WarmUp/new_collection.png)
 
 ## Métodos principales de los servicios web (HTTP Methods)
 
@@ -400,7 +400,7 @@ DELETE /usuarios/5
 ```
 - **Resultado esperado:** El servidor elimina el usuario con id=5.
 
-![Metodo HTTP](metodo_http.png)
+![Metodo HTTP](/Assets/Stage_1/WarmUp/metodo_http.png)
 
 ## Estructura básica de un archivo en Robot Framework   
 Un archivo de Robot Framework se organiza en **secciones**. Cada sección comienza con un encabezado rodeado de tres asteriscos (`***`). Estas son las principales:  
@@ -423,7 +423,7 @@ Sección en la que se escriben los **casos de prueba**. Cada caso incluye un nom
 ### Keywords  
 Sección dedicada a la creación de **keywords personalizados**. Permite encapsular lógica y pasos repetitivos para hacer que las pruebas sean más legibles, organizadas y reutilizables.  
 
-![Metodo HTTP](estructura_basica_robot_framework.png)
+![Estructura Basica de un archivo Robot](/Assets/Stage_1/WarmUp/estructura_basica_robot_framework.png)
 
 ---
 
@@ -466,7 +466,7 @@ Objetivo: familiarizarse con el flujo de trabajo de importar colecciones y ejecu
 
 #### Instrucciones:
 
-En la carpeta `warmup/`, busca el archivo stage_1_warmup_qax.json.
+En la carpeta `Assets/Stage_1/WarmUp`, busca el archivo [stage_1_warmup_qax.json.](/Assets/Stage_1/WarmUp/stage_1_warmup_qax.json)
 
 1. Abre Postman en tu máquina o en el cliente web
 

@@ -158,7 +158,7 @@ Validar Login Exitoso
 
 ---
 
-![variables-robot-framework](variables.png)
+![variables-robot-framework](/Assets/Stage_2/WarmUp/variables.png)
 
 ---
 
@@ -358,7 +358,7 @@ Probar API Login
 
 ---
 
-![keywords-framework](keywords.png)
+![keywords-framework](/Assets/Stage_2/WarmUp/keywords.png)
 
 
 ## 3. Estructura Test cases 
@@ -880,7 +880,7 @@ GET User With Header
 - Debugging fácil: imprime headers cuando algo falla; muchas veces el error viene de un header mal escrito.
 
 
-![Header-http](header.png)
+![Header-http](/Assets/Stage_2/WarmUp/header.png)
 -- 
 
 ## 8. Mini desafío
