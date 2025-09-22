@@ -98,7 +98,7 @@ Feature: Gestión de publicaciones y comentarios en la API JSONPlaceholder
 
 ```
 
-💡 **Tips para Tester:**  
+💡 **Tips Ninja For Testing**  
 - Lee la historia de usuario con atención antes de abrir Postman.  
 - Identifica el **objetivo del negocio** (qué se quiere lograr con la API).  
 - Esto te ayudará a diseñar pruebas que tengan sentido y no solo requests sueltos.  

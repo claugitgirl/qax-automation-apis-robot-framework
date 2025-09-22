@@ -40,8 +40,8 @@ Al finalizar este ejercicio, los participantes podrán:
 
 - CP-1 — Crear usuario exitosamente
 
-  **Dado** que tengo con un userName único y una password válida
-  **Cuando**  envío POST /Account/v1/User,
+  **Dado** que el usuario desea crear un nuevo usuario
+  **Cuando**  el Usuario envia la peticion para la creación del usuario
   **Entonces** la API responde con HTTP 201 y devuelve userId (UUID)
 
   Esperado: status_code == 201 y respuesta contiene una clave userId.
@@ -64,12 +64,127 @@ Al finalizar este ejercicio, los participantes podrán:
 
   Esperado: status_code == 200 y respuesta contiene userID igual al {userId} consultado.
 
-
 ---
 
-### 💡 Tip para tester:
+## Solución 
+
+> Usando el mismo proyecto realizado en el `exercise_1`
+
+### CP-1 — Crear usuario exitosamente
+
+### 1. Crear el archivo para el `Test Case``
+
+> Ruta recomendada `tests/bookStore/Account/Test_User.robot`
+
+```robot
+  *** Settings ***
+  Documentation     Test Case: Crear usuario con POST /Account/v1/User
+  ...               Verifica que se cree un usuario con userName único y password válida
+  Resource  ../../../resource/keywords/createUser.resource
+
+  *** Test Cases ***
+  Crear usuario exitosamente
+      [Documentation]    Crear un usuario nuevo usando datos validos.
+      Given que el usuario desea crear un nuevo usuario
+      When el usuario envia la peticion para la creación del usuario
+      Then la API responde el userId
+
+```
+### 2. Crear la Keywords `createUser.resource`
+
+> Ruta recomendada `resource/keywords/createUser.resource`
 
 
+```robot
+*** Settings ***
+Documentation  Acciones y validaciones en el endpoint User
+Library    RequestsLibrary
+Library    JSONLibrary
+Library    Collections
+Library    String
+Resource  ../variables/setupBookStore.resource
+
+*** Variables ***
+${ENDPOINT_USER}    ${BASE_URL}${CONTEXT_ACCOUNT}${USER}
+
+*** Keywords ***
+que el usuario desea crear un nuevo usuario
+    [Documentation]   Crear un JSON dinamico con un username unico y un password valido con el formato correcto
+    # Generar userName único
+    ${random}=   Generate Random String    5    [LETTERS][NUMBERS]
+    ${userName}=  Set Variable    ninja_for_testing_${random}
+    ${password}=  Set Variable    Test@1234
+    # Preparar el payload
+    &{payload}=   Create Dictionary    userName=${userName}    password=${password}
+    Set Global Variable    &{payload}
+    Set Global Variable    ${userName}
+
+el usuario envia la peticion para la creación del usuario
+    [Documentation]  El usuario crea un nuevo post en el endpoint /posts utilizando
+            ...  el método POST y un cuerpo JSON por defecto.
+    ${response}=   POST    url=${ENDPOINT_USER}    json=${payload}   headers=${HEADERS}
+    Set Global Variable    ${response}
+
+la API responde el userId
+    [Documentation]   Valida el estado de la respuesta, valia que responda el userId y lo guardamos en una variable global
+    Status Should Be    201    ${response}
+    Validar el userId
+
+Validar el userId
+    [Documentation]    valia que responda el userId y que tenga el formato valido y almacenada en una variable global
+    ${userId}    Set Variable    ${response.json()}[userID]
+    # Validar que userId tenga formato UUID
+    ${pattern}=    Set Variable    ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+    Should Match Regexp    ${userId}    ${pattern}   msg=userId no tiene formato UUID válido
+    Set Global Variable    ${userId}
+
+
+```
+
+### 3. Crear las variables `setupBookStore.resource`
+
+> Ruta recomendada `resource/variables/setupBookStore.resource`
+
+
+```robot
+*** settings ***
+Documentation  Variables de configuraciones url y endpoint para Book Store
+
+*** Variables ***
+${BASE_URL}         https://demoqa.com
+${CONTEXT_ACCOUNT}    /Account/v1
+${USER}    /user
+${GENERATE_TOKEN}    /GenerateToken
+${AUTH_TOKEN}   ${EMPTY}
+${USER_ID}   ${EMPTY}
+${USERNAME}  ${EMPTY}
+&{HEADERS}     Content-Type=application/json
+
+```
+
+### 4. Ejecutar
+
+```bash
+robot --outputdir output  tests/bookStore
+```
+
+
+### 💡 Tip Ninja For Testing:
+
+- Usa variables dinámicas: Para userName único, genera strings aleatorios para evitar conflictos al crear usuarios repetidos.
+
+- Valida siempre el status code primero: Antes de extraer datos del body, asegura que la petición tuvo éxito (200, 201, etc.).
+
+- Guarda valores importantes: Usa Set Suite Variable o Set Global Variable para reutilizar userID en otros tests.
+
+- Usa expresiones regulares para formatos: Validar UUID u otros patrones evita errores de formato y asegura datos consistentes.
+- Log y visibilidad: Usa Log y Log To Console para que tus valores aparezcan en report.html y log.html.
+
+- Divide tests en pasos claros: Dado = preparación, Cuando = acción, Entonces = validación. Facilita lectura y mantenimiento.
+
+- Prepara payloads reutilizables: Crea keywords para “crear usuario”, “login”, etc., así no repites código.
+
+- Inspecciona siempre la respuesta: Si algo falla, imprime ${response.content} antes de validar, ayuda a depurar rápido.
 ---
 
 ### 👈 Volver al [Training](./README.md)

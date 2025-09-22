@@ -114,7 +114,7 @@ CP03 - Listar comentarios de un post
 ```
 > Guardar el archivo con la extensión `.robot`
 
-### 💡 Tip para tester:
+### 💡 Tip Ninja For Testing:
 
 #### 1. Reutilización de código con Keywords
 - Las **keywords** permiten encapsular acciones comunes en nuestras pruebas.
