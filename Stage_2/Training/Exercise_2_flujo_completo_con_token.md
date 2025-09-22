@@ -24,7 +24,7 @@ Al finalizar este ejercicio, los participantes podrán:
 
 - BaseUrl:https://demoqa.com
 
-## Flujo principal
+## Flujo para obtener la información del usuario
 
 - POST `/Account/v1/User` → crear usuario con userName y password.
 

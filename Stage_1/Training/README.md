@@ -16,8 +16,8 @@
 ## 📂 Index
 
 - **[Exercise 01:](Exercise_1_Primer_Test_Api.md)** Primer test de API – Historia de usuario y casos de prueba - 15 M
-    - **[Challenge 01:](Challegue_1_Probando_Postman.md)**  Probar endpoint en Postman - 15 M
+    - **[Challenge 01:](Challenge_1_Probando_Postman.md)**  Probar endpoint en Postman - 15 M
 - **[Exercise 02:](Exercise_2_Automatizando_apis_request.md)** Primer test automatizado con Request Library Python - 30 M
-    - **[Challenge 02:](Challegue_2_Automatizando_mi_primera_api.md)** Automatizando mi primera Api. 15 M
+    - **[Challenge 02:](Challenge_2_Automatizando_mi_primera_api.md)** Automatizando mi primera Api. 15 M
 
 ### 👈 Volver al [Stage 1](../README.md)
