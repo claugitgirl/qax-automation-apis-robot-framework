@@ -17,7 +17,7 @@
 
 - **[Exercise 01:](Exercise_1_construcción_de_proyecto.md)** Realizar proyecto completo para las automatizaciones en Apis - 25 M
     - **[Challenge 01:](Challegue_1_mi_primer_proyecto_en_robot_framework.md)** Escalando mi proyecto de automatización - 15 M
-- **[Exercise 02:](Exercise_2_Automatizando_Apis_Avanzadas.md)** Uso de token y generacion de request body dinamicos- 30 M
+- **[Exercise 02:](Exercise_2_flujo_completo_token.md)** Uso de token y generacion de request body dinamicos- 30 M
     - **[Challenge 02:](Challegue_2_Automatizando_mi_primera_api.md)** Automatizando mi primera Api. 15 M
 
 ### 👈 Volver al [Stage 1](../README.md)
