@@ -1,4 +1,4 @@
-# Challenge 2: Mi prmera Automatizacion de Apis en Request Library.
+# Challenge 2: Mi primera Automatizacion de Apis en Request Library.
 
 En este reto, tomarás los casos de prueba que creaste en Postman para la API de **ReqRes** en el primer [Challenge 1](Challenge_1_Probando_Postman.md) y los automatizarás usando **Request** en Robot Framework con Python.  
 El objetivo es que el aprendiz comprendan cómo convertir pruebas manuales en tests automatizados, validando tanto códigos de estado como contenido de la respuesta.
