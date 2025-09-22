@@ -55,11 +55,11 @@ Este token será obligatorio para autenticar tus peticiones a la API, permitién
 
 3. Diseñar tests individuales para cada endpoint
 
-    Crear un test para crear usuarios y validar que se creó correctamente.
+        Crear un test para crear usuarios y validar que se creó correctamente.
 
-    Crear un test para crear publicaciones y validar que la publicación existe.
+        Crear un test para crear publicaciones y validar que la publicación existe.
 
-    Crear un test para crear comentarios y validar que se agregaron al post correcto.
+        Crear un test para crear comentarios y validar que se agregaron al post correcto.
 
 4. Crear un test de flujo end-to-end
 
