@@ -27,6 +27,6 @@ Finalmente, aprenderás a validar las respuestas en JSON, asegurándote no solo 
 
 - [Warm Up #2](./WarmUp/README.md) – Uso de Variables, keywords y estructuras de proyecto.
 - [Training #2](./Training/README.md) –  Reutilizacion de keywords, ejercios avanzados con token y request dinamicos.
-- [Mission #2](./Mission/README.md) – Creación de un proyecto completo desde cero
+- [Mission #2](./Mission/README.md) – Creación de un proyecto completo desde cero automatizando apis con token
 
 ### 👈 Volver al [Inicio](../README.md)

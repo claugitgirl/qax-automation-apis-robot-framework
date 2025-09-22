@@ -1,91 +1,89 @@
-# Mission: Automatización de APIs – Dog API 🐶
-En esta misión vamos a explorar la **Dog API** ([Doc Apis](https://dogapi.dog/docs/api-v2)), una API pública que proporciona información sobre razas, grupos y datos curiosos de perros.  
-El objetivo es que los participantes aprendan a transformar una historia de usuario y sus criterios de aceptación en **casos de prueba claros**, ejecutarlos primero manualmente en **Postman** y luego automatizarlos usando **Robot Framework + Requests Library**.
+# Mission: Proyecto de Automatización de APIs con Token – Go Rest API 
 
-Al finalizar esta misión, los participantes podrán:
-- Construir casos de prueba basados en criterios de aceptación.
-- Validar respuestas de endpoints públicos en Postman.
-- Automatizar pruebas con Robot Framework siguiendo buenas prácticas.
+En esta misión vamos a utilizar la **[Go Rest Api](https://gorest.co.in/)**, una API pública que nos permite gestionar token, usuarios, commentarios y publicaciones.  
 
----
+El objetivo del ninja es aprender a interactuar con la API de manera práctica, comprendiendo cómo:
 
-## Historia de Usuario
-**Como** usuario de la aplicación de perros municipal,  
-**Quiero** consultar información sobre razas de perros, grupos de razas y curiosidades,  
-**Para** garantizar que los datos sean correctos y consistentes en los distintos endpoints de la API.
+Al finalizar esta misión, podra:
+- Configurar la estructura del proyecto (carpetas para tests, data).
+- Preparar requests básicos (GET, POST, PUT, DELETE) con headers y payloads.
+- Definir tests claros y reutilizables, usando variables y keywords para mantener el código limpio.
+- Generar y usar tokens de autenticación.
+- Crear, obtener y manipular usuarios.
 
 ---
+Para comenzar a interactuar con la API, es necesario crear una cuenta y generar un token de acceso:
 
-### Criterios de Aceptación
+1. Crear cuenta: Ingresa a [Go Rest Signup](https://gorest.co.in/consumer/login)
+ y registra un usuario.
 
-Para el endpoint `/breeds`, cada objeto de raza debe cumplir con los siguientes criterios:
+2. Obtener token: Una vez registrado, genera tu token personal en [Go Rest Access Tokens](https://gorest.co.in/my-account/access-tokens)
 
-1. **Campo `id`**
-    - Debe existir y ser un string UUID válido.
+Este token será obligatorio para autenticar tus peticiones a la API, permitiéndote crear usuarios, consultar datos y realizar acciones protegidas.
 
-2. **Campo `type`**
-    - Debe existir y ser igual a `"breed"`.
+## Historia de Usuario – Flujos de Prueba API Go Rest
 
-3. **Campo `attributes.name`**
-    - Debe existir y ser un string no vacío.
+**Como** tester de APIs,
+**Quiero** automatizar y validar la creación de usuarios, publicaciones y comentarios,
+**Para** que pueda asegurarme de que la API funciona correctamente y cumple los contratos esperados.
 
-4. **Campo `attributes.description`**
-    - Debe existir y ser un string descriptivo.
+## Casos de prueba principales:
 
-5. **Campo `attributes.hypoallergenic`**
-    - Debe ser un valor booleano (`true` o `false`).
+1. Crear usuario – Validar que se pueda crear un usuario con datos válidos.
 
-6. **Campo `attributes.life`**
-    - Debe contener `min` y `max` como enteros.
-    - Valores permitidos: `min` ≥ 10, `max` ≤ 20.
+2. Crear publicación – Validar que un usuario pueda crear publicaciones asociadas a su cuenta.
 
-7. **Campos `attributes.male_weight` y `attributes.female_weight`**
-    - Deben contener `min` y `max` como enteros.
-    - Los rangos deben ser **iguales para macho y hembra**:
-      ```
-      male_weight.min == female_weight.min
-      male_weight.max == female_weight.max
-      ```
-
-8. **Campo `relationships.group.data`**
-    - Debe contener `id` como string y `type` igual a `"group"`.
-
-9. **Raza existente**
-    - Al consultar la raza por su `id` usando `/breeds/{id}`:
-        - Si el `id` corresponde a una raza existente, el sistema **debe devolver código HTTP 200**.
-        - La respuesta debe incluir el `id` solicitado y toda la información asociada (`name`, `description`, `life`, `weight`, `hypoallergenic`, `group`).
-
-10. **Raza inexistente**
-    - Al consultar la raza por su `id` usando `/breeds/{id}`:
-        - Si el `id` no corresponde a ninguna raza, el sistema **debe devolver código HTTP 404**.
-        - La respuesta puede incluir un mensaje indicando que la raza no fue encontrada.
-
----
-
-## 💡 **Instrucciones:**
-
-1. Construir los casos de prueba que cubran todos los criterios de aceptación, en Gherkin
-2. Probar los casos primero en **Postman** para validar manualmente la respuesta de los endpoints.
-3. Automatizar los mismos casos usando **Robot Framework + Requests Library**, siguiendo buenas prácticas:
-    - Validar códigos HTTP.
-    - Verificar campos obligatorios en las respuestas.
-    - Manejar listas de datos y propiedades anidadas (`attributes`, `relationships`).
-4. Subir archivo .robot, reporte de ejecucion y colección en postman a la carpeta ./Delivery
+3. Crear comentario – Validar que un comentario se pueda agregar a una publicación existente.
 
 **Mensaje para el aprendiz:**
-> "Primero prueba los endpoints en Postman para familiarizarte con la estructura de la API. Luego automatiza los tests en Robot Framework, transformando cada caso de prueba manual en un test reproducible y confiable. Recuerda validar tanto códigos de estado como los campos importantes de cada respuesta."
-
+>se comparte la [colección de Postman](/Assets/Stage_2/Mission/Api%20Testing%20-%20Go%20Rest-%20QAX.postman_collection.json), donde puedes ver todos los endpoints, ejemplos de payloads y los contratos de las respuestas. Esto facilita entender qué enviar y qué esperar en cada prueba sin necesidad de entrar en detalles técnicos de automatización.
 ---
 
-## 💡 Tip importante
-Para construir tus casos de prueba correctamente, siempre guíate por la **documentación oficial de la API** disponible en Swagger.  
-En el caso de la **Dog API**, consulta todos los endpoints, parámetros, estructuras de respuesta y códigos HTTP esperados aquí: [Dog API Swagger](https://dogapi.dog/api/v2/api-docs/v2/swagger.json).
+## Instrucciones
 
-Esto te permitirá:
-- Entender la estructura de los endpoints y las relaciones entre recursos.
-- Verificar los campos obligatorios y sus tipos.
-- Diseñar casos de prueba precisos y evitar errores por suposiciones incorrectas.
-- Automatizar tests de manera confiable en Postman y Robot Framework.
+1. Crear proyecto desde cero
+
+    Crear una carpeta para el proyecto.
+
+2. Configurar un entorno virtual para instalar dependencias de manera aislada.
+
+    Instalar dependencias necesarias
+
+    Instalar Robot Framework.
+
+    Instalar Requests Library y cualquier otra librería necesaria para trabajar con APIs y JSON.
+
+3. Diseñar tests individuales para cada endpoint
+
+    Crear un test para crear usuarios y validar que se creó correctamente.
+
+    Crear un test para crear publicaciones y validar que la publicación existe.
+
+    Crear un test para crear comentarios y validar que se agregaron al post correcto.
+
+4. Crear un test de flujo end-to-end
+
+    En un solo caso de prueba:
+
+        Crear un usuario.
+
+        Crear una publicación asociada a ese usuario.
+
+        Crear un comentario asociado a esa publicación.
+
+        Validar en cada paso que los recursos se crearon correctamente usando GET/ID.
+
+5. Ejecutar los tests y generar reportes
+
+    Ejecutar todos los tests y verificar que los pasos pasen correctamente.
+
+    Generar el reporte y log para revisar los resultados.
+
+6. Subir el proyecto completo
+
+    Incluir la estructura del proyecto, tests, keywords ... y cualquier archivo de configuración.
+
+    Reporte de ejecución
 
 
-### 👈 Volver al [Stage 1](../README.md)
+### 👈 Volver al [Stage 2](../README.md)
