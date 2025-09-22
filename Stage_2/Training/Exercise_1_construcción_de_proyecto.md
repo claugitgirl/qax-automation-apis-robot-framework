@@ -10,11 +10,11 @@ Al finalizar este ejercicio, el ninja podra:
 - Practicar en la contrucción desde cero de un proyecto real y estruturado.
 ---
 
-## Gestión de Publicaciones y Comentarios
+## Gestión de Publicaciones 
 
 ### Historia de Usuario
 **Como** tester de APIs,  
-**Quiero** poder crear publicaciones (posts), listar usuarios y obtener comentarios asociados a un usuario  
+**Quiero** poder crear publicaciones (posts)
 **Para** validar que la API funcione correctamente y que los datos sean consistentes.
 
 Base_url: https://jsonplaceholder.typicode.com/
