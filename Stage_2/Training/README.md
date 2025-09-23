@@ -1,4 +1,4 @@
-# Training #2: Creacion de proyecto real  🐍✨
+# Training #2: Creacion de proyecto real  ✨
 
 ## 🎯 Goals
     - Construir keywords reutilizables para simplificar la automatización de pruebas de APIs.  

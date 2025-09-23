@@ -1,4 +1,4 @@
-#  👀 Stage_2: Agudizando la visión del ninja 
+# Agudizando la visión del ninja  👀 #2
 
 En esta estación vamos a comenzar nuestro viaje por la automatización de APIs con Robot Framework. Imagina que las APIs son como ventanillas de servicio: tú llegas con una petición (GET, POST, PUT, DELETE) y esperas una respuesta clara.
 

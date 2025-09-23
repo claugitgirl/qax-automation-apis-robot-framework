@@ -11,3 +11,4 @@
 .venv
 __pycache__
 ***/api_testing_robot_qax
+.idea
