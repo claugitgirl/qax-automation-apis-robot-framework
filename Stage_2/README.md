@@ -1,4 +1,4 @@
-#  👀 Stage_2: Agudizando la visión del ninja 
+# Agudizando la visión del ninja  👀 #2
 
 En esta estación vamos a comenzar nuestro viaje por la automatización de APIs con Robot Framework. Imagina que las APIs son como ventanillas de servicio: tú llegas con una petición (GET, POST, PUT, DELETE) y esperas una respuesta clara.
 
@@ -27,6 +27,6 @@ Finalmente, aprenderás a validar las respuestas en JSON, asegurándote no solo 
 
 - [Warm Up #2](./WarmUp/README.md) – Uso de Variables, keywords y estructuras de proyecto.
 - [Training #2](./Training/README.md) –  Reutilizacion de keywords, ejercios avanzados con token y request dinamicos.
-- [Mission #2](./Mission/README.md) – Creación de un proyecto completo desde cero
+- [Mission #2](./Mission/README.md) – Creación de un proyecto completo desde cero automatizando apis con token
 
 ### 👈 Volver al [Inicio](../README.md)
