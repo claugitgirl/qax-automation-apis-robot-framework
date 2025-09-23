@@ -2,7 +2,7 @@
 ¡Bienvenido/a al campo de entrenamiento para llevar tus pruebas de APIs al siguiente nivel!  
 Este módulo está diseñado para quienes ya conocen pruebas de APIs, pero quieren automatizarlas usando **Robot Framework** con **Python** y la **Requests Library**.  
 
----
+----
 
 ## 🎯 Objetivo  
 Capacitar a los participantes en la automatización de APIs, enfocándose en: sesiones, keywords reutilizables y buenas prácticas de Robot Framework.  
