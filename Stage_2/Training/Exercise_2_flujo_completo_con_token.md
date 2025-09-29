@@ -3,7 +3,7 @@
 En este ejercicio, vamos a dar un paso más allá en la automatización de pruebas de APIs utilizando Robot Framework y la Requests Library.
 El reto se centrará en la **[Book Store API](https://demoqa.com/swagger/)**, donde trabajaremos con autenticación basada en tokens y aprenderemos a generar dinámicamente cuerpos de peticiones (JSON). Esto nos permitirá acercarnos a escenarios mucho más realistas y similares a los que un QA se encontrará en su vida laboral.
 
-Al finalizar este ejercicio, los participantes podrán:
+Al finalizar este ejercicio, podra:
 
   - Comprender cómo funciona el flujo de autenticación con tokens en APIs modernas.
   - Implementar la obtención y almacenamiento de un token para reutilizarlo en múltiples peticiones.
@@ -68,7 +68,7 @@ Al finalizar este ejercicio, los participantes podrán:
 
 ## Solución 
 
-> Usando el mismo proyecto realizado en el `exercise_1`
+> Usando el mismo proyecto realizado en el `Exercise_1`
 
 ### CP-1 — Crear usuario exitosamente
 
