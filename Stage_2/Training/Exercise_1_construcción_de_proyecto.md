@@ -101,7 +101,7 @@ api_testing_robot_qax/
 └── README.md
 
 ```
-#### 5️⃣ Definir las dependencias, data y readme
+#### 4️⃣ Definir las dependencias, data y readme
 
 -  Escribir la dependencias con sus versiones en `requirements.txt`
 
@@ -168,7 +168,7 @@ pip install -r requirements.txt
   
 ```
 
-#### 6️⃣ Definir variables globales `resource/variables/setup`
+#### 5️⃣ Definir variables globales `resource/variables/setup`
 
 ```robot
 *** settings ***
@@ -181,7 +181,7 @@ ${POST}    /posts
 
 ```
 
-#### 7️⃣ Crear el archivo keyword para realizar el Post `resource/doPost.resource``
+#### 6️⃣ Crear el archivo keyword para realizar el Post `resource/doPost.resource`
 
 ```robot 
 *** Settings ***
@@ -221,7 +221,7 @@ Los campos "title", "body" y "userId" deben coincidir con lo enviado
     Should Be Equal As Integers    ${response.json()}[userId]     ${payload}[userId]
 ```
 
-#### 8️⃣ Crear el Test Case utilizando la Keyword `tests/test_post_api.robot``
+####  7️⃣ Crear el Test Case utilizando la Keyword `tests/test_post_api.robot`
 
 ```robot 
 *** Settings ***
@@ -240,7 +240,7 @@ Validar creación exitosa de un nuevo post
 
 
 ```
-#### 9️⃣ Ejecutar las pruebas
+#### 8️⃣ Ejecutar las pruebas
 
 ```bash
 robot -d output tests/
@@ -255,7 +255,7 @@ output/
 └── report.html
 
 ```
-> Abrir con un navegador el archivo `log.html``
+> Abrir con un navegador el archivo `log.html`
 
 ### ✅ Con esto tienes:
 
