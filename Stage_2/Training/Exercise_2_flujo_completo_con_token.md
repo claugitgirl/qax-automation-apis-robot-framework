@@ -72,7 +72,7 @@ Al finalizar este ejercicio, podra:
 
 ### CP-1 — Crear usuario exitosamente
 
-### 1. Crear el archivo para el `Test Case``
+### 1. Crear el archivo para el `Test Case`
 
 > Ruta recomendada `tests/bookStore/Account/Test_User.robot`
 
