@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-12-11T19:02:03.846429" rpa="false" schemaversion="5">
+<suite id="s1" name="stage1 mision1 TheSimpsonclauV1" source="C:\ArchivosClaudia\qaxpert_training\APIS\deliveries\qax-automation-apis-robot-framework\Stage_1\Mission\stage1_mision1_TheSimpsonclauV1.robot">
+<test id="s1-t1" name="TC01 Status 200 contrato base" line="12">
+<kw name="GET" owner="RequestsLibrary">
+<msg time="2025-12-11T19:02:05.750883" level="INFO">GET Request : url=https://thesimpsonsapi.com/api/characters 
+ path_url=/api/characters 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2025-12-11T19:02:05.766080" level="INFO">GET Response : url=https://thesimpsonsapi.com/api/characters 
+ status=200, reason=OK 
+ headers={'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Date': 'Thu, 11 Dec 2025 14:21:57 GMT', 'x-frame-options': 'SAMEORIGIN', 'Apigw-Requestid': 'VbX8IhrWCYcEJDw=', 'referrer-policy': 'no-referrer', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'x-content-type-options': 'nosniff', 'X-Permitted-Cross-Domain-Policies': 'none', 'x-xss-protection': '0', 'access-control-allow-origin': '*', 'Origin-Agent-Cluster': '?1', 'x-dns-prefetch-control': 'off', 'X-Download-Options': 'noopen', 'Content-Encoding': 'gzip', 'Vary': 'accept-encoding', 'X-Cache': 'Hit from cloudfront', 'Via': '1.1 4e200ddb95975a7a95483b79d1683e50.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'LIM50-P1', 'Alt-Svc': 'h3=":443"; ma=86400', 'X-Amz-Cf-Id': 'aP7a8z1-xupzY6yP-zi0RW9u0k91DcAcdamO7eaVCr_8kw5iah6UlA==', 'Age': '31208'} 
+ body={"count":1182,"next":"https://thesimpsonsapi.com/api/characters?page=2","prev":null,"pages":60,"results":[{"id":1,"age":39,"birthdate":"1956-05-12","gender":"Male","name":"Homer Simpson","occupation":"Safety Inspector","portrait_path":"/character/1.webp","phrases":["Doh!","Why you little...!","Woo-hoo!","Mmm... (food)... *drooling*","Stupid Flanders!","Shut up Flanders!","AAAAGHH!","Lisa, knock off that racket!","Uh oh, the boss.","Lets all go out for frosty chocolate milkshakes!","Whatever, Ill be at Moes.","I am evil Ho-mer! I am evil Ho-mer! I am evil Ho-mer!","Better them than me.","Better them than me... Oh wait, that was me.","Marge, my face hurts again!"],"status":"Alive"},{"id":2,"age":39,"birthdate":null,"gender":"Female","name":"Marge Simpson","occupation":"Unemployed","portrait_path":"/character/2.webp","phrases":["Hrmmm...","Now its Marges time to shine!","Oh!","Oh, Homie!","Its true. Women arent very good drivers."],"status":"Alive"},{"id":3,"age":10,"birthdate":"1980-02-23","gender":"Male","name":"Bart Simpson","occupation":"Student at Springfield Elementary School","portrait_path":"/character/3.webp","phrases":["¡Ay Caramba!","Eat my shorts!","I didnt do it!","Dont have a cow, man.","I’m Bart Simpson, who the hell are you?","Aah! Sideshow Bob!","Nobody better lay a finger on my Butterfinger!","I didnt think it was physically possible, but this both sucks and blows."],"status":"Alive"},{"id":4,"age":8,"birthdate":"1982-05-09","gender":"Female","name":"Lisa Simpson","occupation":"Student at Springfield Elementary School, CTU Agent, Hall-monitor, Member of PETA","portrait_path":"/character/4.webp","phrases":["Well, I wish you wouldnt. Because, aside from the fact that he has the same frailties as all human beings, hes the only father I have. Therefore, he is my model of manhood, and my estimation of him will govern the prospects of my adult relationships. So I hope you bear in mind that any knock at him is a knock at me. And I am far too young to defend myself against such onslaughts.","Bart!","If anyone wants me, Ill be in my room.","Quit it, Bart!","BAAAAART!!","Mommy.","David Hasselhoff.","Homer.","Having never received encouragement, Im not sure how it should sound, but here goes: I believe in you.","Shut up, Meg.","The truth must be told.","I hope these are recyclable.","Yeah, Bart!"],"status":"Alive"},{"id":5,"age":1,"birthdate":"1990-11-07","gender":"Female","name":"Maggie Simpson","occupation":"Unknown","portrait_path":"/character/5.webp","phrases":["*suck-suck*","Good night.","Daddy."],"status":"Alive"},{"id":6,"age":null,"birthdate":null,"gender":"Male","name":"Abe Simpson II","occupation":"Retired","portrait_path":"/character/6.webp","phrases":["Ahh!","Im Santa? Oh, now Ill never die!","Hi, David, Im Grampa!","They pay me $800 a week to tell a cat and mouse what to do!"],"status":"Alive"},{"id":7,"age":null,"birthdate":null,"gender":"Female","name":"Patty Bouvier","occupation":"Springfield DMV Employee","portrait_path":"/character/7.webp","phrases":["Some days at the DMV, we dont let the line move at all. We call those weekdays.","Hell no! I like girls!"],"status":"Alive"},{"id":8,"age":null,"birthdate":null,"gender":"Female","name":"Selma Bouvier","occupation":"Employee of Department of Motor Vehicles","portrait_path":"/character/8.webp","phrases":["Hows my blubber in-law?","Drivers License is on me!"],"status":"Alive"},{"id":9,"age":60,"birthdate":null,"gender":"Male","name":"Ned Flanders","occupation":"The Leftorium (formerly)","portrait_path":"/character/9.webp","phrases":["Howdily-doodily, neighborino!","Hi-diddly-ho!"],"status":"Alive"},{"id":10,"age":null,"birthdate":null,"gender":"Female","name":"Maude Flanders","occupation":"Housewife (former)","portrait_path":"/character/10.webp","phrases":["I dont judge Homer or Marge. Thats for vengeful God to do.","Neddy doesnt believe in insurance. He considers it a form of gambling.","I know. They make you uncomfortable.","In many ways, Maude Flanders was a supporting player in our lives. She didnt grab our attention with memorable catchphrases, or comical accents. But, whether you noticed her or not, Maude was always there but then she was still alive in episode 6","Excuse me, Edna. I dont think were talking about love here. Were talking about S-E-X in front of the C-H-I-L-D-R-E-N."],"status":"Deceased"},{"id":11,"age":null,"birthdate":null,"gender":"Male","name":"Rod Flanders","occupation":"Student at Springfield Elementary School","portrait_path":"/character/11.webp","phrases":["Yay!!","What does gay mean??"],"status":"Alive"},{"id":12,"age":null,"birthdate":null,"gender":"Male","name":"Todd Flanders","occupation":"Student at Springfield Elementary SchoolStudent at a religious private school (formerly)","portrait_path":"/character/12.webp","phrases":["I said I dont want any damn vegetables!"],"status":"Alive"},{"id":13,"age":1381,"birthdate":"1886-09-15","gender":"Male","name":"Charles Montgomery Burns","occupation":"Owner &amp; Director of the Springfield Nuclear Power Plant","portrait_path":"/character/13.webp","phrases":["Excellent!","Release the hounds!","Smithers!","Smithers, who is this ?","Simpson, eh?","Youre fired!","Oh, Fiddlesticks!"],"status":"Alive"},{"id":14,"age":null,"birthdate":null,"gender":"Male","name":"Waylon Smithers, Jr.","occupation":"Assistant to Mr. Burns","portrait_path":"/character/14.webp","phrases":["Yes, sir?","Thats Homer Simpson, sir - one of your [put-down]s from Sector 7G.","Actually, I value every second were together: from the moment I squeeze his orange juice in the morning, till I... tuck him in at night. Hes not just my boss, hes my best friend, too.","All right, thats it. You know, I used to wonder why Mr. Burns hated humanity. Now I know. You open your heart and they mock your very decency."],"status":"Alive"},{"id":15,"age":null,"birthdate":null,"gender":"Male","name":"Krusty the Clown","occupation":"Television personality","portrait_path":"/character/15.webp","phrases":["Hey hey, kids!","Hoohoohoohahaha!","Why you little!","Im Krusty The Clown! And I Love you!"],"status":"Alive"},{"id":16,"age":null,"birthdate":null,"gender":"Male","name":"Moe Szyslak","occupation":"Bartender and Owner of Moe's Tavern","portrait_path":"/character/16.webp","phrases":["How ya doing?","Whaaaaaaat?","Whats-a-matter, Homer?","When I get a hold of you, Ill (insert threat here)","Hi ya, Midge.","Mike Rotch","Im a stupid moron with an ugly  face, and a big butt, and my butt smells, and I like to kiss my own butt."],"status":"Alive"},{"id":17,"age":47,"birthdate":null,"gender":"Male","name":"Apu Nahasapeemapetilon","occupation":"Owner of the Kwik-E-Mart","portrait_path":"/character/17.webp","phrases":["Thank you! Come again.","That is a great dishonor to my ancestors and my God, but okay.","Okay, whatever.","Alright.","I cant believe you dont shut up!","(Referring to Homer) He slept, he stole, he was rude to the customers. Still, there goes the best-damned employee a convenience store ever had."],"status":"Alive"},{"id":18,"age":57,"birthdate":"1953-07-08","gender":"Male","name":"Seymour Skinner","occupation":"Principal of Springfield Elementary School","portrait_path":"/character/18.webp","phrases":[],"status":"Alive"},{"id":19,"age":null,"birthdate":"1945-03-31","gender":"Male","name":"Gary Chalmers","occupation":"Superintendent of Springfield Elementary School","portrait_path":"/character/19.webp","phrases":["SKINNERRRRRR!","Aurora Borealis? At this time of year, at this time of day, in this part of the country, localized ENTIRELY within your kitchen..?"],"status":"Alive"},{"id":20,"age":null,"birthdate":null,"gender":"Female","name":"Edna Krabappel","occupation":"Fourth grade teacher at Springfield Elementary School (formerly)","portrait_path":"/character/20.webp","phrases":["Ha!","These tests will have no effect on your grades. They merely determine your future social status and financial success. If any.","Do what I mean, not what I say.","No matter what youve done, I always thought there was a spark of decency in you, Bart Simpson, but I was wrong. I never thought Id say this to a child, but you are bad on the inside.","Remember: if you can teach one kid one thing, then today will be a success..."],"status":"Deceased"}]} 
+ </msg>
+<msg time="2025-12-11T19:02:05.769431" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>${BASE_URL}${ENDPOINT_CHARACTERS}</arg>
+<arg>expected_status=200</arg>
+<doc>Sends a GET request.</doc>
+<status status="PASS" start="2025-12-11T19:02:04.790562" elapsed="0.979617"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-12-11T19:02:05.789848" level="INFO">${json} = {'count': 1182, 'next': 'https://thesimpsonsapi.com/api/characters?page=2', 'prev': None, 'pages': 60, 'results': [{'id': 1, 'age': 39, 'birthdate': '1956-05-12', 'gender': 'Male', 'name': 'Homer Simp...</msg>
+<var>${json}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.771985" elapsed="0.019040"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2025-12-11T19:02:05.797100" level="INFO">${count} = 1182</msg>
+<var>${count}</var>
+<arg>${json}</arg>
+<arg>count</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.794359" elapsed="0.003201"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2025-12-11T19:02:05.800185" level="INFO">${pages} = 60</msg>
+<var>${pages}</var>
+<arg>${json}</arg>
+<arg>pages</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.798295" elapsed="0.003613"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>este es conteo: ${count}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.804010" elapsed="0.006190"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${json}</arg>
+<arg>count</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.813148" elapsed="0.006796"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${json}</arg>
+<arg>next</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.822740" elapsed="0.002564"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${json}</arg>
+<arg>prev</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.826441" elapsed="0.002370"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${json}</arg>
+<arg>pages</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.829906" elapsed="0.003009"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${json}</arg>
+<arg>results</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.834222" elapsed="0.001320"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-12-11T19:02:05.837576" level="INFO">${is_int_count} = True</msg>
+<var>${is_int_count}</var>
+<arg>isinstance(${count}, int)</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.836226" elapsed="0.001730"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-12-11T19:02:05.845270" level="INFO">${is_int_pages} = True</msg>
+<var>${is_int_pages}</var>
+<arg>isinstance(${pages}, int)</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.838615" elapsed="0.008317"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${is_int_count}</arg>
+<arg>msg=El valor ${count} NO es un entero.</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" start="2025-12-11T19:02:05.854493" elapsed="67.185749"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${is_int_pages}</arg>
+<arg>msg=El valor ${pages} NO es un entero.</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" start="2025-12-11T19:03:13.041047" elapsed="0.001618"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${json['results']}</arg>
+<arg>msg=results debe ser array</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" start="2025-12-11T19:03:13.043285" elapsed="88.233893"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<msg time="2025-12-11T19:04:42.718815" level="FAIL">Resolving variable '${resp.headers}' failed: Variable '${resp}' not found. Did you mean:
+    ${response}</msg>
+<arg>${resp.headers}</arg>
+<arg>Content-Type</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="FAIL" start="2025-12-11T19:04:41.278027" elapsed="1.441859">Resolving variable '${resp.headers}' failed: Variable '${resp}' not found. Did you mean:
+    ${response}</status>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${resp.headers["Content-Type"]}</arg>
+<arg>application/json</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.721710" elapsed="0.001221"/>
+</kw>
+<kw name="To Json" owner="RequestsLibrary">
+<msg time="2025-12-11T19:04:42.725704" level="WARN">Keyword 'RequestsLibrary.To Json' is deprecated. Please use ${resp.json()} instead. Have a look at the improved HTML output as pretty printing replacement.</msg>
+<var>${json}</var>
+<arg>${resp.content}</arg>
+<doc>*DEPRECATED* Please use ${resp.json()} instead. Have a look at the improved HTML output as pretty printing replacement.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.723770" elapsed="0.003259"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.728344" elapsed="0.000636"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<var>${resp}</var>
+<arg>api</arg>
+<arg>/characters?page=1</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.729756" elapsed="0.000765"/>
+</kw>
+<kw name="To Json" owner="RequestsLibrary">
+<msg time="2025-12-11T19:04:42.731843" level="WARN">Keyword 'RequestsLibrary.To Json' is deprecated. Please use ${resp.json()} instead. Have a look at the improved HTML output as pretty printing replacement.</msg>
+<var>${json}</var>
+<arg>${resp.content}</arg>
+<doc>*DEPRECATED* Please use ${resp.json()} instead. Have a look at the improved HTML output as pretty printing replacement.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.731319" elapsed="0.001774"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>id</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.735965" elapsed="0.000552"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>age</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.737137" elapsed="0.000415"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>birthdate</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.738058" elapsed="0.000327"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>gender</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.738877" elapsed="0.000379"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>name</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.739823" elapsed="0.000384"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>occupation</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.741190" elapsed="0.001120"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>portrait_path</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.744788" elapsed="0.000998"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>phrases</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.746833" elapsed="0.000689"/>
+</kw>
+<kw name="Dictionary Should Contain Key" owner="Collections">
+<arg>${c}</arg>
+<arg>status</arg>
+<doc>Fails if ``key`` is not found from ``dictionary``.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.748262" elapsed="0.000487"/>
+</kw>
+<kw name="Should Be Integer">
+<arg>${c["id"]}</arg>
+<status status="NOT RUN" start="2025-12-11T19:04:42.750458" elapsed="0.000782"/>
+</kw>
+<kw name="Should Be Integer">
+<arg>${c["age"]}</arg>
+<status status="NOT RUN" start="2025-12-11T19:04:42.752254" elapsed="0.000444"/>
+</kw>
+<kw name="Should Be String" owner="String">
+<arg>${c["name"]}</arg>
+<doc>Fails if the given ``item`` is not a string.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.753307" elapsed="0.000439"/>
+</kw>
+<kw name="Should Match Regexp" owner="BuiltIn">
+<arg>${c["birthdate"]}</arg>
+<arg>^\\d{4}-\\d{2}-\\d{2}$</arg>
+<doc>Fails if ``string`` does not match ``pattern`` as a regular expression.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.754230" elapsed="0.000410"/>
+</kw>
+<kw name="Should Match Regexp" owner="BuiltIn">
+<arg>${c["portrait_path"]}</arg>
+<arg>^/character/\\d+\\.webp$</arg>
+<doc>Fails if ``string`` does not match ``pattern`` as a regular expression.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.755083" elapsed="0.000349"/>
+</kw>
+<kw name="Should Not Be Equal" owner="BuiltIn">
+<arg>${c["phrases"]}</arg>
+<arg>${None}</arg>
+<doc>Fails if the given objects are equal.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.755874" elapsed="0.000714"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${c["phrases"]}</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.757409" elapsed="0.000418"/>
+</kw>
+<var name="${c}"/>
+<status status="NOT RUN" start="2025-12-11T19:04:42.735268" elapsed="0.023342"/>
+</iter>
+<var>${c}</var>
+<value>@{json["results"]}</value>
+<status status="NOT RUN" start="2025-12-11T19:04:42.733823" elapsed="0.025859"/>
+</for>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>isinstance(${count}, int)</arg>
+<arg>msg=El valor ${count} NO es un entero.</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.762221" elapsed="0.001614"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<var>${is_string}</var>
+<arg>isinstance(${count}, str)</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.765522" elapsed="0.002154"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<var>${is_int}</var>
+<arg>isinstance(${count}, int)</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.769252" elapsed="0.000925"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<var>${is_float}</var>
+<arg>isinstance(${count}, float)</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.772082" elapsed="0.001713"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${is_string}</arg>
+<arg>msg=El valor ${count} NO es un String</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.775540" elapsed="0.001275"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${is_int}</arg>
+<arg>msg=El valor ${count} NO es un entero.</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.778733" elapsed="0.000883"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${is_float}</arg>
+<arg>msg=El valor ${count} NO es un flotante.</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2025-12-11T19:04:42.780793" elapsed="0.000814"/>
+</kw>
+<doc>Verifica que un GET despliega la lista de personajes con campos especificos.</doc>
+<status status="FAIL" start="2025-12-11T19:02:04.780617" elapsed="158.002206">Resolving variable '${resp.headers}' failed: Variable '${resp}' not found. Did you mean:
+    ${response}</status>
+</test>
+<doc>Es una Suit de pruebas para API The simpson</doc>
+<status status="FAIL" start="2025-12-11T19:02:03.881429" elapsed="158.904413"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="stage1 mision1 TheSimpsonclauV1" id="s1" pass="0" fail="1" skip="0">stage1 mision1 TheSimpsonclauV1</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-12-11T19:04:42.725704" level="WARN">Keyword 'RequestsLibrary.To Json' is deprecated. Please use ${resp.json()} instead. Have a look at the improved HTML output as pretty printing replacement.</msg>
+<msg time="2025-12-11T19:04:42.731843" level="WARN">Keyword 'RequestsLibrary.To Json' is deprecated. Please use ${resp.json()} instead. Have a look at the improved HTML output as pretty printing replacement.</msg>
+</errors>
+</robot>
